@@ -1,0 +1,6 @@
+OSF: https://osf.io/rzd7k
+baslangic: 2026-11-27 13:01:19 UTC
+makale_olcum.py sha256: 91e14d2d928b8d2ebc312ff9aca08ec5ce3db7f05ebce756f4f61565ad2d95f2
+liste: 34 model
+bitis: 2026-11-27 13:21:38 UTC
+json sayisi: 34 (34 olmali)

@@ -1,0 +1,8 @@
+# Versions used for the experiments (NVIDIA DGX Spark, Python 3.12.3)
+torch==2.14.1        # CUDA 13.0 build
+ncps==1.0.1          # CfC cell
+numpy
+opencv-python        # cv2: image loading, resizing, anonymisation
+matplotlib           # figures (makale_kiyas.py)
+# Data collection (Windows machine): CARLA 0.9.16 Python API (carla, agents.navigation) — install from the CARLA release
+# Anonymisation: EgoBlur Gen2 (https://github.com/facebookresearch/EgoBlur), imported as gen2.* by egoblur_deneme.py

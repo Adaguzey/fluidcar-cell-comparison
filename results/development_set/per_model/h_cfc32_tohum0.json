@@ -1,0 +1,202 @@
+{
+  "etiket": "h_cfc32_tohum0",
+  "model": "sonuclar/20261118_055000_arac-hiz-komut_kb0.3_duran0.5_cfc32_do0.1_data_v6_birlesik/en_iyi_model.pt",
+  "hucre": "cfc",
+  "birim": 32,
+  "dropout": 0.1,
+  "veri": "data_gelistirme_v7",
+  "ornek": 21665,
+  "mc_gecis": 20,
+  "kosullar": {
+    "normal": {
+      "tek": 2.018959188056987,
+      "tek_hareketli": 2.920274737304286,
+      "tek_viraj": 6.261877047598752,
+      "gaz_yuzde": 9.685495495796204,
+      "fren_yuzde": 5.188336968421936
+    },
+    "normal_mc": {
+      "tek": 2.017980329530123,
+      "tek_hareketli": 2.9202299275513313,
+      "tek_viraj": 6.273459912506115,
+      "gaz_yuzde": 9.635952115058899,
+      "fren_yuzde": 5.164356529712677,
+      "belirsizlik_ort": 0.16998761479587685,
+      "spearman_belirsizlik_hata": 0.6987903101755952,
+      "tek_en_emin_%90": 1.4768133610378917,
+      "tek_en_emin_%80": 1.2167914727959759,
+      "belirsizlik_viraj": 0.4981721718997359,
+      "belirsizlik_duran": 0.09198792529707768
+    },
+    "kare_%10": {
+      "tek": 2.231233229175206,
+      "tek_hareketli": 3.120792206025776,
+      "tek_viraj": 6.559531792742282,
+      "gaz_yuzde": 14.580155909061432,
+      "fren_yuzde": 9.086943417787552,
+      "belirsizlik_ort": 0.19586945619368773,
+      "spearman_belirsizlik_hata": 0.4355937808471724,
+      "tek_en_emin_%90": 1.754683941404892,
+      "tek_en_emin_%80": 1.501493471985555,
+      "belirsizlik_viraj": 0.5210917658740344,
+      "belirsizlik_duran": 0.12829709652111082,
+      "maske_tohumu": 0,
+      "tek_3maske_ort": 2.2352263446183187,
+      "tek_3maske": [
+        2.231233229175206,
+        2.2414718335966954,
+        2.2329739710830556
+      ],
+      "tek_viraj_3maske_ort": 6.530065573797434
+    },
+    "kare_%30": {
+      "tek": 2.49872889815608,
+      "tek_hareketli": 3.3423271222205804,
+      "tek_viraj": 6.811912795803998,
+      "gaz_yuzde": 15.379993617534637,
+      "fren_yuzde": 11.165641248226166,
+      "belirsizlik_ort": 0.22477405380515736,
+      "spearman_belirsizlik_hata": 0.2649642645588964,
+      "tek_en_emin_%90": 2.1018073300237763,
+      "tek_en_emin_%80": 1.9307347660231922,
+      "belirsizlik_viraj": 0.5517439050756238,
+      "belirsizlik_duran": 0.16445473219855553,
+      "maske_tohumu": 0,
+      "tek_3maske_ort": 2.4830402951747477,
+      "tek_3maske": [
+        2.49872889815608,
+        2.469143324835299,
+        2.4812486625328636
+      ],
+      "tek_viraj_3maske_ort": 6.711620833424258
+    },
+    "kare_%50": {
+      "tek": 2.5939341076691638,
+      "tek_hareketli": 3.4461902391166324,
+      "tek_viraj": 7.0782393004761515,
+      "gaz_yuzde": 15.523894131183624,
+      "fren_yuzde": 11.368002742528915,
+      "belirsizlik_ort": 0.23480818662627637,
+      "spearman_belirsizlik_hata": 0.3347873868896314,
+      "tek_en_emin_%90": 2.136533453788089,
+      "tek_en_emin_%80": 1.960285550638783,
+      "belirsizlik_viraj": 0.6043158873926631,
+      "belirsizlik_duran": 0.15336790861923308,
+      "maske_tohumu": 0,
+      "tek_3maske_ort": 2.6139304533955747,
+      "tek_3maske": [
+        2.5939341076691638,
+        2.6052038629829637,
+        2.642653389534596
+      ],
+      "tek_viraj_3maske_ort": 7.088924628990337
+    },
+    "gurultu_%5": {
+      "tek": 2.061586684391054,
+      "tek_hareketli": 2.9746262687551295,
+      "tek_viraj": 6.147911748541373,
+      "gaz_yuzde": 9.214721620082855,
+      "fren_yuzde": 5.429632589221001,
+      "belirsizlik_ort": 0.1811908556970373,
+      "spearman_belirsizlik_hata": 0.7306066165915359,
+      "tek_en_emin_%90": 1.4903123114375834,
+      "tek_en_emin_%80": 1.2260267880237876,
+      "belirsizlik_viraj": 0.5253199148261671,
+      "belirsizlik_duran": 0.09384030114919566
+    },
+    "gurultu_%10": {
+      "tek": 2.304576717888853,
+      "tek_hareketli": 3.315986989185124,
+      "tek_viraj": 6.642292972774372,
+      "gaz_yuzde": 9.89893302321434,
+      "fren_yuzde": 6.399895250797272,
+      "belirsizlik_ort": 0.21350949593514573,
+      "spearman_belirsizlik_hata": 0.7439272144366853,
+      "tek_en_emin_%90": 1.7701306242472181,
+      "tek_en_emin_%80": 1.4449061966971515,
+      "belirsizlik_viraj": 0.5386868203642119,
+      "belirsizlik_duran": 0.1189571988593367
+    },
+    "bulanik": {
+      "tek": 2.018616223212032,
+      "tek_hareketli": 2.91975707853859,
+      "tek_viraj": 6.260278073372342,
+      "gaz_yuzde": 9.688975661993027,
+      "fren_yuzde": 5.192147940397263,
+      "belirsizlik_ort": 0.16995722745880346,
+      "spearman_belirsizlik_hata": 0.7056039459687038,
+      "tek_en_emin_%90": 1.478808033697486,
+      "tek_en_emin_%80": 1.2256887937254526,
+      "belirsizlik_viraj": 0.49787837650338823,
+      "belirsizlik_duran": 0.09198870880384659
+    }
+  },
+  "hava": {
+    "gece": {
+      "ornek": 8748,
+      "tek": 2.058828128859189,
+      "tek_hareketli": 2.816703342946931,
+      "belirsizlik_ort": 0.1686870703626674
+    },
+    "yagmur": {
+      "ornek": 6477,
+      "tek": 2.0666095843819248,
+      "tek_hareketli": 2.90380908663479,
+      "belirsizlik_ort": 0.20521294455624275
+    },
+    "sis": {
+      "ornek": 0,
+      "tek": NaN,
+      "tek_hareketli": NaN,
+      "belirsizlik_ort": NaN
+    },
+    "gunduz_kuru": {
+      "ornek": 8691,
+      "tek": 1.9185930082825613,
+      "belirsizlik_ort": 0.15664802732486582
+    }
+  },
+  "oturum": {
+    "20261104_163919_ClearSunset": {
+      "tek": 1.999265329287177,
+      "belirsizlik_ort": 0.14947864715167009
+    },
+    "20261104_164121_MidRainyNoon": {
+      "tek": 2.2609550973899113,
+      "belirsizlik_ort": 0.20643258175757465
+    },
+    "20261104_164331_ClearNoon": {
+      "tek": 1.7357934347445798,
+      "belirsizlik_ort": 0.1442279872131018
+    },
+    "20261104_164511_ClearNight": {
+      "tek": 1.873513239229962,
+      "belirsizlik_ort": 0.14377510234578117
+    },
+    "20261104_164732_SoftRainNoon": {
+      "tek": 2.0081629103415914,
+      "belirsizlik_ort": 0.19424412307758285
+    },
+    "20261104_164942_ClearNoon": {
+      "tek": 1.7982863590901528,
+      "belirsizlik_ort": 0.1409340691752721
+    },
+    "20261104_165125_ClearSunset": {
+      "tek": 2.1396253634839186,
+      "belirsizlik_ort": 0.19517229881079634
+    },
+    "20261104_165318_ClearNight": {
+      "tek": 2.5052680633328386,
+      "belirsizlik_ort": 0.18201566436527866
+    },
+    "20261104_165542_CloudyNight": {
+      "tek": 1.8674522080355007,
+      "belirsizlik_ort": 0.13281638487184286
+    },
+    "20261104_165818_SoftRainNight": {
+      "tek": 1.934514281345716,
+      "belirsizlik_ort": 0.2147867900271594
+    }
+  },
+  "sure_sn": 42.2
+}

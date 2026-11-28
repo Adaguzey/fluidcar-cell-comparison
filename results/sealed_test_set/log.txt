@@ -1,0 +1,640 @@
+[makale olcum] 34 model | veri data_test_v6 | MC 20
+
+=== h_cfc128_tohum0 | cfc | birim 128 | dropout 0.1 | 20261118_180447_arac-hiz-komut_kb0.3_duran0.5_cfc128_do0.1_data_v6_birlesik
+  yukleniyor: 20261030_102345_CloudyNoon
+  yukleniyor: 20261030_102553_WetSunset
+  yukleniyor: 20261030_102800_CloudyNoon
+  yukleniyor: 20261030_102954_CloudySunset
+  yukleniyor: 20261030_103150_WetCloudyNight
+  yukleniyor: 20261030_103410_WetCloudyNight
+  yukleniyor: 20261104_162553_CloudyNoon
+  yukleniyor: 20261104_162747_ClearNoon
+  yukleniyor: 20261104_162948_WetNoon
+  yukleniyor: 20261104_163136_ClearNight
+  yukleniyor: 20261104_163404_ClearNight
+  yukleniyor: 20261104_163644_CloudyNight
+  yukleniyor: 20261030_102345_CloudyNoon
+  yukleniyor: 20261030_102553_WetSunset
+  yukleniyor: 20261030_102800_CloudyNoon
+  yukleniyor: 20261030_102954_CloudySunset
+  yukleniyor: 20261030_103150_WetCloudyNight
+  yukleniyor: 20261030_103410_WetCloudyNight
+  yukleniyor: 20261104_162553_CloudyNoon
+  yukleniyor: 20261104_162747_ClearNoon
+  yukleniyor: 20261104_162948_WetNoon
+  yukleniyor: 20261104_163136_ClearNight
+  yukleniyor: 20261104_163404_ClearNight
+  yukleniyor: 20261104_163644_CloudyNight
+  normal         tek 1.93 | hareketli 2.96 | viraj 6.11
+  normal_mc      tek 1.92 | hareketli 2.96 | viraj 6.10 | belirsizlik 0.20 der, rho +0.56, en emin %90 -> 1.54
+  hava: gece 2.04 (n=10836, unc 0.15) | yagmur 1.73 (n=8729, unc 0.19) | sis nan (n=0, unc nan) | gunduz_kuru 1.88 (n=10843, unc 0.24)
+  kare_%10       tek 1.93 | hareketli 2.97 | viraj 6.14 | belirsizlik 0.21 der, rho +0.53, en emin %90 -> 1.54
+    kare_%10: 3 maske ort 1.94 (1.93, 1.94, 1.94)
+  kare_%30       tek 1.99 | hareketli 3.01 | viraj 6.25 | belirsizlik 0.24 der, rho +0.50, en emin %90 -> 1.62
+    kare_%30: 3 maske ort 2.01 (1.99, 2.02, 2.02)
+  kare_%50       tek 2.22 | hareketli 3.09 | viraj 6.36 | belirsizlik 0.31 der, rho +0.52, en emin %90 -> 1.83
+    kare_%50: 3 maske ort 2.26 (2.22, 2.26, 2.30)
+  gurultu_%5     tek 2.00 | hareketli 3.07 | viraj 6.27 | belirsizlik 0.23 der, rho +0.53, en emin %90 -> 1.59
+  gurultu_%10    tek 2.24 | hareketli 3.44 | viraj 6.58 | belirsizlik 0.29 der, rho +0.53, en emin %90 -> 1.86
+  bulanik        tek 1.93 | hareketli 2.96 | viraj 6.10 | belirsizlik 0.20 der, rho +0.61, en emin %90 -> 1.53
+  kamera_gizli   tek 3.29 | hareketli 5.20 | viraj 12.60
+    kamera gizli / normal viraj orani: 2.06 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_cfc128_tohum0.json  (56.9 sn)
+
+=== h_cfc128_tohum1 | cfc | birim 128 | dropout 0.1 | 20261118_210237_arac-hiz-komut_kb0.3_duran0.5_cfc128_do0.1_data_v6_birlesik_tohum1
+  normal         tek 2.02 | hareketli 3.11 | viraj 6.26
+  normal_mc      tek 2.02 | hareketli 3.11 | viraj 6.25 | belirsizlik 0.18 der, rho +0.68, en emin %90 -> 1.28
+  hava: gece 2.15 (n=10836, unc 0.16) | yagmur 1.98 (n=8729, unc 0.20) | sis nan (n=0, unc nan) | gunduz_kuru 1.91 (n=10843, unc 0.18)
+  kare_%10       tek 2.08 | hareketli 3.13 | viraj 6.37 | belirsizlik 0.22 der, rho +0.73, en emin %90 -> 1.48
+    kare_%10: 3 maske ort 2.08 (2.08, 2.07, 2.08)
+  kare_%30       tek 2.29 | hareketli 3.32 | viraj 6.52 | belirsizlik 0.28 der, rho +0.64, en emin %90 -> 1.85
+    kare_%30: 3 maske ort 2.30 (2.29, 2.31, 2.31)
+  kare_%50       tek 2.67 | hareketli 3.71 | viraj 6.71 | belirsizlik 0.33 der, rho +0.58, en emin %90 -> 2.24
+    kare_%50: 3 maske ort 2.68 (2.67, 2.70, 2.66)
+  gurultu_%5     tek 2.18 | hareketli 3.36 | viraj 6.60 | belirsizlik 0.19 der, rho +0.67, en emin %90 -> 1.34
+  gurultu_%10    tek 2.40 | hareketli 3.69 | viraj 6.98 | belirsizlik 0.23 der, rho +0.65, en emin %90 -> 1.58
+  bulanik        tek 2.02 | hareketli 3.11 | viraj 6.26 | belirsizlik 0.18 der, rho +0.68, en emin %90 -> 1.29
+  kamera_gizli   tek 3.28 | hareketli 5.18 | viraj 12.89
+    kamera gizli / normal viraj orani: 2.06 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_cfc128_tohum1.json  (47.0 sn)
+
+=== h_cfc128_tohum2 | cfc | birim 128 | dropout 0.1 | 20261122_040307_arac-hiz-komut_kb0.3_duran0.5_cfc128_do0.1_data_v6_birlesik_tohum2
+  normal         tek 2.20 | hareketli 3.26 | viraj 7.32
+  normal_mc      tek 2.20 | hareketli 3.26 | viraj 7.32 | belirsizlik 0.23 der, rho +0.60, en emin %90 -> 1.63
+  hava: gece 2.43 (n=10836, unc 0.21) | yagmur 2.18 (n=8729, unc 0.22) | sis nan (n=0, unc nan) | gunduz_kuru 2.08 (n=10843, unc 0.24)
+  kare_%10       tek 2.28 | hareketli 3.44 | viraj 7.45 | belirsizlik 0.24 der, rho +0.60, en emin %90 -> 1.76
+    kare_%10: 3 maske ort 2.29 (2.28, 2.29, 2.29)
+  kare_%30       tek 2.48 | hareketli 3.72 | viraj 7.57 | belirsizlik 0.26 der, rho +0.60, en emin %90 -> 1.94
+    kare_%30: 3 maske ort 2.49 (2.48, 2.48, 2.50)
+  kare_%50       tek 2.75 | hareketli 4.16 | viraj 7.77 | belirsizlik 0.27 der, rho +0.60, en emin %90 -> 2.20
+    kare_%50: 3 maske ort 2.77 (2.75, 2.79, 2.78)
+  gurultu_%5     tek 2.26 | hareketli 3.31 | viraj 7.53 | belirsizlik 0.24 der, rho +0.61, en emin %90 -> 1.70
+  gurultu_%10    tek 2.42 | hareketli 3.50 | viraj 7.94 | belirsizlik 0.28 der, rho +0.60, en emin %90 -> 1.93
+  bulanik        tek 2.20 | hareketli 3.26 | viraj 7.31 | belirsizlik 0.23 der, rho +0.59, en emin %90 -> 1.63
+  kamera_gizli   tek 3.49 | hareketli 5.46 | viraj 13.58
+    kamera gizli / normal viraj orani: 1.86 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_cfc128_tohum2.json  (46.9 sn)
+
+=== h_cfc16_tohum0 | cfc | birim 16 | dropout 0.1 | 20261117_173152_arac-hiz-komut_kb0.3_duran0.5_cfc16_do0.1_data_v6_birlesik
+  normal         tek 3.80 | hareketli 3.19 | viraj 6.49
+  normal_mc      tek 3.74 | hareketli 3.18 | viraj 6.49 | belirsizlik 0.24 der, rho +0.45, en emin %90 -> 1.65
+  hava: gece 2.21 (n=10836, unc 0.20) | yagmur 1.87 (n=8729, unc 0.19) | sis nan (n=0, unc nan) | gunduz_kuru 5.34 (n=10843, unc 0.31)
+  kare_%10       tek 3.85 | hareketli 3.21 | viraj 6.51 | belirsizlik 0.30 der, rho +0.55, en emin %90 -> 1.84
+    kare_%10: 3 maske ort 3.89 (3.85, 3.91, 3.91)
+  kare_%30       tek 3.95 | hareketli 3.24 | viraj 6.55 | belirsizlik 0.33 der, rho +0.55, en emin %90 -> 1.94
+    kare_%30: 3 maske ort 4.00 (3.95, 4.02, 4.02)
+  kare_%50       tek 4.00 | hareketli 3.31 | viraj 6.59 | belirsizlik 0.36 der, rho +0.52, en emin %90 -> 2.01
+    kare_%50: 3 maske ort 4.05 (4.00, 4.08, 4.07)
+  gurultu_%5     tek 3.35 | hareketli 3.27 | viraj 6.72 | belirsizlik 0.31 der, rho +0.49, en emin %90 -> 1.73
+  gurultu_%10    tek 2.60 | hareketli 3.44 | viraj 7.02 | belirsizlik 0.33 der, rho +0.47, en emin %90 -> 1.97
+  bulanik        tek 3.79 | hareketli 3.19 | viraj 6.49 | belirsizlik 0.24 der, rho +0.46, en emin %90 -> 1.65
+  kamera_gizli   tek 3.32 | hareketli 5.09 | viraj 12.50
+    kamera gizli / normal viraj orani: 1.93 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_cfc16_tohum0.json  (46.3 sn)
+
+=== h_cfc16_tohum1 | cfc | birim 16 | dropout 0.1 | 20261117_203139_arac-hiz-komut_kb0.3_duran0.5_cfc16_do0.1_data_v6_birlesik_tohum1
+  normal         tek 1.93 | hareketli 2.98 | viraj 6.29
+  normal_mc      tek 1.93 | hareketli 2.98 | viraj 6.30 | belirsizlik 0.13 der, rho +0.29, en emin %90 -> 1.27
+  hava: gece 2.14 (n=10836, unc 0.13) | yagmur 1.79 (n=8729, unc 0.12) | sis nan (n=0, unc nan) | gunduz_kuru 1.78 (n=10843, unc 0.13)
+  kare_%10       tek 1.95 | hareketli 3.01 | viraj 6.39 | belirsizlik 0.14 der, rho +0.31, en emin %90 -> 1.30
+    kare_%10: 3 maske ort 1.95 (1.95, 1.95, 1.95)
+  kare_%30       tek 2.03 | hareketli 3.08 | viraj 6.58 | belirsizlik 0.17 der, rho +0.36, en emin %90 -> 1.39
+    kare_%30: 3 maske ort 2.01 (2.03, 2.01, 2.00)
+  kare_%50       tek 2.11 | hareketli 3.17 | viraj 6.71 | belirsizlik 0.20 der, rho +0.40, en emin %90 -> 1.39
+    kare_%50: 3 maske ort 2.11 (2.11, 2.11, 2.10)
+  gurultu_%5     tek 1.98 | hareketli 3.08 | viraj 6.54 | belirsizlik 0.14 der, rho +0.31, en emin %90 -> 1.29
+  gurultu_%10    tek 2.16 | hareketli 3.38 | viraj 6.75 | belirsizlik 0.18 der, rho +0.44, en emin %90 -> 1.41
+  bulanik        tek 1.93 | hareketli 2.98 | viraj 6.29 | belirsizlik 0.13 der, rho +0.32, en emin %90 -> 1.28
+  kamera_gizli   tek 3.30 | hareketli 5.24 | viraj 12.97
+    kamera gizli / normal viraj orani: 2.06 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_cfc16_tohum1.json  (46.2 sn)
+
+=== h_cfc16_tohum2 | cfc | birim 16 | dropout 0.1 | 20261121_160214_arac-hiz-komut_kb0.3_duran0.5_cfc16_do0.1_data_v6_birlesik_tohum2
+  normal         tek 1.95 | hareketli 2.82 | viraj 5.98
+  normal_mc      tek 1.94 | hareketli 2.81 | viraj 5.99 | belirsizlik 0.25 der, rho +0.71, en emin %90 -> 1.48
+  hava: gece 2.18 (n=10836, unc 0.31) | yagmur 2.00 (n=8729, unc 0.34) | sis nan (n=0, unc nan) | gunduz_kuru 1.80 (n=10843, unc 0.21)
+  kare_%10       tek 1.96 | hareketli 2.83 | viraj 6.05 | belirsizlik 0.25 der, rho +0.72, en emin %90 -> 1.51
+    kare_%10: 3 maske ort 1.97 (1.96, 1.97, 1.97)
+  kare_%30       tek 2.00 | hareketli 2.92 | viraj 6.20 | belirsizlik 0.26 der, rho +0.75, en emin %90 -> 1.62
+    kare_%30: 3 maske ort 1.99 (2.00, 1.99, 1.99)
+  kare_%50       tek 2.07 | hareketli 3.03 | viraj 6.38 | belirsizlik 0.27 der, rho +0.78, en emin %90 -> 1.72
+    kare_%50: 3 maske ort 2.07 (2.07, 2.07, 2.06)
+  gurultu_%5     tek 2.00 | hareketli 2.96 | viraj 6.25 | belirsizlik 0.27 der, rho +0.68, en emin %90 -> 1.68
+  gurultu_%10    tek 2.48 | hareketli 3.41 | viraj 6.78 | belirsizlik 0.44 der, rho +0.58, en emin %90 -> 2.19
+  bulanik        tek 1.94 | hareketli 2.82 | viraj 5.98 | belirsizlik 0.25 der, rho +0.70, en emin %90 -> 1.48
+  kamera_gizli   tek 3.29 | hareketli 5.21 | viraj 12.88
+    kamera gizli / normal viraj orani: 2.15 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_cfc16_tohum2.json  (46.3 sn)
+
+=== h_cfc32_tohum0 | cfc | birim 32 | dropout 0.1 | 20261118_055000_arac-hiz-komut_kb0.3_duran0.5_cfc32_do0.1_data_v6_birlesik
+  normal         tek 1.99 | hareketli 3.07 | viraj 7.00
+  normal_mc      tek 1.99 | hareketli 3.06 | viraj 7.01 | belirsizlik 0.16 der, rho +0.73, en emin %90 -> 1.35
+  hava: gece 1.94 (n=10836, unc 0.14) | yagmur 1.66 (n=8729, unc 0.17) | sis nan (n=0, unc nan) | gunduz_kuru 2.13 (n=10843, unc 0.16)
+  kare_%10       tek 2.18 | hareketli 3.23 | viraj 7.16 | belirsizlik 0.18 der, rho +0.45, en emin %90 -> 1.62
+    kare_%10: 3 maske ort 2.19 (2.18, 2.20, 2.19)
+  kare_%30       tek 2.43 | hareketli 3.41 | viraj 7.23 | belirsizlik 0.21 der, rho +0.26, en emin %90 -> 1.98
+    kare_%30: 3 maske ort 2.44 (2.43, 2.45, 2.44)
+  kare_%50       tek 2.53 | hareketli 3.52 | viraj 7.55 | belirsizlik 0.22 der, rho +0.33, en emin %90 -> 2.02
+    kare_%50: 3 maske ort 2.54 (2.53, 2.55, 2.56)
+  gurultu_%5     tek 2.01 | hareketli 3.10 | viraj 6.88 | belirsizlik 0.17 der, rho +0.72, en emin %90 -> 1.39
+  gurultu_%10    tek 2.15 | hareketli 3.30 | viraj 7.04 | belirsizlik 0.20 der, rho +0.74, en emin %90 -> 1.63
+  bulanik        tek 1.99 | hareketli 3.07 | viraj 7.00 | belirsizlik 0.16 der, rho +0.73, en emin %90 -> 1.35
+  kamera_gizli   tek 3.43 | hareketli 5.44 | viraj 13.35
+    kamera gizli / normal viraj orani: 1.91 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_cfc32_tohum0.json  (46.5 sn)
+
+=== h_cfc32_tohum1 | cfc | birim 32 | dropout 0.1 | 20261118_084702_arac-hiz-komut_kb0.3_duran0.5_cfc32_do0.1_data_v6_birlesik_tohum1
+  normal         tek 1.95 | hareketli 2.90 | viraj 6.31
+  normal_mc      tek 1.97 | hareketli 2.90 | viraj 6.33 | belirsizlik 0.19 der, rho +0.76, en emin %90 -> 1.46
+  hava: gece 2.21 (n=10836, unc 0.19) | yagmur 1.92 (n=8729, unc 0.20) | sis nan (n=0, unc nan) | gunduz_kuru 1.76 (n=10843, unc 0.20)
+  kare_%10       tek 2.00 | hareketli 2.94 | viraj 6.31 | belirsizlik 0.20 der, rho +0.74, en emin %90 -> 1.53
+    kare_%10: 3 maske ort 1.99 (2.00, 1.99, 1.98)
+  kare_%30       tek 2.11 | hareketli 3.06 | viraj 6.36 | belirsizlik 0.23 der, rho +0.73, en emin %90 -> 1.76
+    kare_%30: 3 maske ort 2.10 (2.11, 2.09, 2.10)
+  kare_%50       tek 2.19 | hareketli 3.18 | viraj 6.38 | belirsizlik 0.24 der, rho +0.72, en emin %90 -> 1.82
+    kare_%50: 3 maske ort 2.19 (2.19, 2.19, 2.19)
+  gurultu_%5     tek 2.03 | hareketli 3.04 | viraj 6.55 | belirsizlik 0.20 der, rho +0.76, en emin %90 -> 1.58
+  gurultu_%10    tek 2.47 | hareketli 3.54 | viraj 6.81 | belirsizlik 0.29 der, rho +0.77, en emin %90 -> 2.00
+  bulanik        tek 1.96 | hareketli 2.90 | viraj 6.31 | belirsizlik 0.19 der, rho +0.75, en emin %90 -> 1.46
+  kamera_gizli   tek 3.00 | hareketli 4.74 | viraj 11.29
+    kamera gizli / normal viraj orani: 1.79 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_cfc32_tohum1.json  (46.6 sn)
+
+=== h_cfc32_tohum2 | cfc | birim 32 | dropout 0.1 | 20261121_220359_arac-hiz-komut_kb0.3_duran0.5_cfc32_do0.1_data_v6_birlesik_tohum2
+  normal         tek 2.09 | hareketli 3.19 | viraj 5.97
+  normal_mc      tek 2.08 | hareketli 3.19 | viraj 5.96 | belirsizlik 0.38 der, rho +0.12, en emin %90 -> 1.72
+  hava: gece 2.17 (n=10836, unc 0.38) | yagmur 1.96 (n=8729, unc 0.37) | sis nan (n=0, unc nan) | gunduz_kuru 2.01 (n=10843, unc 0.38)
+  kare_%10       tek 2.09 | hareketli 3.20 | viraj 5.95 | belirsizlik 0.38 der, rho +0.16, en emin %90 -> 1.75
+    kare_%10: 3 maske ort 2.09 (2.09, 2.10, 2.10)
+  kare_%30       tek 2.12 | hareketli 3.22 | viraj 5.96 | belirsizlik 0.39 der, rho +0.22, en emin %90 -> 1.80
+    kare_%30: 3 maske ort 2.12 (2.12, 2.12, 2.13)
+  kare_%50       tek 2.19 | hareketli 3.30 | viraj 5.90 | belirsizlik 0.41 der, rho +0.30, en emin %90 -> 1.90
+    kare_%50: 3 maske ort 2.20 (2.19, 2.21, 2.21)
+  gurultu_%5     tek 2.12 | hareketli 3.24 | viraj 6.13 | belirsizlik 0.39 der, rho +0.13, en emin %90 -> 1.82
+  gurultu_%10    tek 2.29 | hareketli 3.50 | viraj 6.80 | belirsizlik 0.43 der, rho +0.10, en emin %90 -> 2.00
+  bulanik        tek 2.09 | hareketli 3.19 | viraj 5.97 | belirsizlik 0.38 der, rho +0.19, en emin %90 -> 1.73
+  kamera_gizli   tek 2.95 | hareketli 4.59 | viraj 10.63
+    kamera gizli / normal viraj orani: 1.78 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_cfc32_tohum2.json  (46.5 sn)
+
+=== h_cfc64_tohum0 | cfc | birim 64 | dropout 0.1 | 20261114_054750_arac-hiz-komut_kb0.3_duran0.5_do0.1_data_v6_birlesik
+  normal         tek 1.89 | hareketli 2.93 | viraj 6.38
+  normal_mc      tek 1.89 | hareketli 2.93 | viraj 6.36 | belirsizlik 0.16 der, rho +0.19, en emin %90 -> 1.36
+  hava: gece 1.92 (n=10836, unc 0.15) | yagmur 1.80 (n=8729, unc 0.17) | sis nan (n=0, unc nan) | gunduz_kuru 1.86 (n=10843, unc 0.16)
+  kare_%10       tek 1.90 | hareketli 2.94 | viraj 6.38 | belirsizlik 0.16 der, rho +0.24, en emin %90 -> 1.35
+    kare_%10: 3 maske ort 1.90 (1.90, 1.90, 1.90)
+  kare_%30       tek 1.94 | hareketli 2.99 | viraj 6.49 | belirsizlik 0.17 der, rho +0.33, en emin %90 -> 1.40
+    kare_%30: 3 maske ort 1.93 (1.94, 1.93, 1.93)
+  kare_%50       tek 1.98 | hareketli 3.03 | viraj 6.49 | belirsizlik 0.19 der, rho +0.47, en emin %90 -> 1.44
+    kare_%50: 3 maske ort 1.99 (1.98, 1.99, 2.00)
+  gurultu_%5     tek 1.97 | hareketli 3.06 | viraj 6.66 | belirsizlik 0.17 der, rho +0.27, en emin %90 -> 1.40
+  gurultu_%10    tek 2.26 | hareketli 3.52 | viraj 7.72 | belirsizlik 0.19 der, rho +0.41, en emin %90 -> 1.61
+  bulanik        tek 1.89 | hareketli 2.93 | viraj 6.37 | belirsizlik 0.16 der, rho +0.18, en emin %90 -> 1.36
+  kamera_gizli   tek 3.46 | hareketli 5.45 | viraj 13.62
+    kamera gizli / normal viraj orani: 2.14 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_cfc64_tohum0.json  (47.5 sn)
+
+=== h_cfc64_tohum1 | cfc | birim 64 | dropout 0.1 | 20261116_104738_arac-hiz-komut_kb0.3_duran0.5_do0.1_data_v6_birlesik_tohum1
+  normal         tek 2.01 | hareketli 2.93 | viraj 6.01
+  normal_mc      tek 2.00 | hareketli 2.92 | viraj 6.01 | belirsizlik 0.19 der, rho +0.61, en emin %90 -> 1.55
+  hava: gece 2.12 (n=10836, unc 0.21) | yagmur 1.93 (n=8729, unc 0.22) | sis nan (n=0, unc nan) | gunduz_kuru 1.96 (n=10843, unc 0.19)
+  kare_%10       tek 2.01 | hareketli 2.93 | viraj 6.03 | belirsizlik 0.20 der, rho +0.61, en emin %90 -> 1.58
+    kare_%10: 3 maske ort 2.01 (2.01, 2.02, 2.02)
+  kare_%30       tek 2.03 | hareketli 2.98 | viraj 6.16 | belirsizlik 0.21 der, rho +0.60, en emin %90 -> 1.59
+    kare_%30: 3 maske ort 2.03 (2.03, 2.03, 2.03)
+  kare_%50       tek 2.07 | hareketli 3.04 | viraj 6.34 | belirsizlik 0.23 der, rho +0.59, en emin %90 -> 1.63
+    kare_%50: 3 maske ort 2.08 (2.07, 2.08, 2.07)
+  gurultu_%5     tek 2.13 | hareketli 3.09 | viraj 6.37 | belirsizlik 0.22 der, rho +0.63, en emin %90 -> 1.70
+  gurultu_%10    tek 2.43 | hareketli 3.48 | viraj 7.20 | belirsizlik 0.27 der, rho +0.64, en emin %90 -> 2.03
+  bulanik        tek 2.01 | hareketli 2.93 | viraj 6.00 | belirsizlik 0.19 der, rho +0.62, en emin %90 -> 1.56
+  kamera_gizli   tek 3.45 | hareketli 5.47 | viraj 13.47
+    kamera gizli / normal viraj orani: 2.24 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_cfc64_tohum1.json  (47.5 sn)
+
+=== h_cfc64_tohum2 | cfc | birim 64 | dropout 0.1 | 20261120_155526_arac-hiz-komut_kb0.3_duran0.5_do0.1_data_v6_birlesik_tohum2
+  normal         tek 2.04 | hareketli 3.10 | viraj 6.33
+  normal_mc      tek 2.04 | hareketli 3.09 | viraj 6.34 | belirsizlik 0.29 der, rho +0.34, en emin %90 -> 1.68
+  hava: gece 2.23 (n=10836, unc 0.25) | yagmur 1.99 (n=8729, unc 0.28) | sis nan (n=0, unc nan) | gunduz_kuru 1.88 (n=10843, unc 0.32)
+  kare_%10       tek 2.04 | hareketli 3.10 | viraj 6.36 | belirsizlik 0.29 der, rho +0.36, en emin %90 -> 1.65
+    kare_%10: 3 maske ort 2.04 (2.04, 2.04, 2.04)
+  kare_%30       tek 2.09 | hareketli 3.14 | viraj 6.33 | belirsizlik 0.33 der, rho +0.37, en emin %90 -> 1.81
+    kare_%30: 3 maske ort 2.10 (2.09, 2.10, 2.10)
+  kare_%50       tek 2.24 | hareketli 3.27 | viraj 6.32 | belirsizlik 0.40 der, rho +0.37, en emin %90 -> 2.04
+    kare_%50: 3 maske ort 2.24 (2.24, 2.25, 2.24)
+  gurultu_%5     tek 2.11 | hareketli 3.18 | viraj 6.60 | belirsizlik 0.31 der, rho +0.42, en emin %90 -> 1.83
+  gurultu_%10    tek 2.35 | hareketli 3.52 | viraj 7.12 | belirsizlik 0.36 der, rho +0.46, en emin %90 -> 2.12
+  bulanik        tek 2.04 | hareketli 3.10 | viraj 6.33 | belirsizlik 0.29 der, rho +0.31, en emin %90 -> 1.69
+  kamera_gizli   tek 3.17 | hareketli 4.99 | viraj 10.21
+    kamera gizli / normal viraj orani: 1.61 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_cfc64_tohum2.json  (47.4 sn)
+
+=== h_cfc64_tohum3 | cfc | birim 64 | dropout 0.1 | 20261121_035955_arac-hiz-komut_kb0.3_duran0.5_do0.1_data_v6_birlesik_tohum3
+  normal         tek 2.03 | hareketli 3.15 | viraj 7.03
+  normal_mc      tek 2.03 | hareketli 3.14 | viraj 7.02 | belirsizlik 0.17 der, rho +0.57, en emin %90 -> 1.48
+  hava: gece 2.28 (n=10836, unc 0.14) | yagmur 1.94 (n=8729, unc 0.17) | sis nan (n=0, unc nan) | gunduz_kuru 1.84 (n=10843, unc 0.18)
+  kare_%10       tek 2.07 | hareketli 3.21 | viraj 7.17 | belirsizlik 0.18 der, rho +0.57, en emin %90 -> 1.54
+    kare_%10: 3 maske ort 2.08 (2.07, 2.09, 2.08)
+  kare_%30       tek 2.16 | hareketli 3.33 | viraj 7.37 | belirsizlik 0.23 der, rho +0.51, en emin %90 -> 1.68
+    kare_%30: 3 maske ort 2.17 (2.16, 2.17, 2.17)
+  kare_%50       tek 2.28 | hareketli 3.46 | viraj 7.44 | belirsizlik 0.28 der, rho +0.50, en emin %90 -> 1.88
+    kare_%50: 3 maske ort 2.30 (2.28, 2.32, 2.31)
+  gurultu_%5     tek 2.12 | hareketli 3.28 | viraj 7.36 | belirsizlik 0.18 der, rho +0.54, en emin %90 -> 1.50
+  gurultu_%10    tek 2.31 | hareketli 3.58 | viraj 8.12 | belirsizlik 0.21 der, rho +0.55, en emin %90 -> 1.63
+  bulanik        tek 2.03 | hareketli 3.15 | viraj 7.02 | belirsizlik 0.17 der, rho +0.58, en emin %90 -> 1.48
+  kamera_gizli   tek 3.37 | hareketli 5.35 | viraj 13.36
+    kamera gizli / normal viraj orani: 1.90 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_cfc64_tohum3.json  (47.4 sn)
+
+=== h_gru88_tohum0 | gru | birim 88 | dropout 0.1 | 20261116_200929_arac-hiz-komut_kb0.3_duran0.5_gru_cfc88_do0.1_data_v6_birlesik
+  normal         tek 2.04 | hareketli 3.00 | viraj 6.57
+  normal_mc      tek 2.05 | hareketli 3.00 | viraj 6.59 | belirsizlik 0.19 der, rho +0.46, en emin %90 -> 1.34
+  hava: gece 2.26 (n=10836, unc 0.22) | yagmur 2.13 (n=8729, unc 0.25) | sis nan (n=0, unc nan) | gunduz_kuru 1.79 (n=10843, unc 0.17)
+  kare_%10       tek 2.10 | hareketli 3.02 | viraj 6.65 | belirsizlik 0.20 der, rho +0.46, en emin %90 -> 1.34
+    kare_%10: 3 maske ort 2.10 (2.10, 2.10, 2.09)
+  kare_%30       tek 2.31 | hareketli 3.11 | viraj 6.92 | belirsizlik 0.23 der, rho +0.52, en emin %90 -> 1.42
+    kare_%30: 3 maske ort 2.30 (2.31, 2.30, 2.30)
+  kare_%50       tek 2.49 | hareketli 3.35 | viraj 7.55 | belirsizlik 0.24 der, rho +0.43, en emin %90 -> 1.65
+    kare_%50: 3 maske ort 2.48 (2.49, 2.47, 2.48)
+  gurultu_%5     tek 2.15 | hareketli 3.20 | viraj 6.91 | belirsizlik 0.20 der, rho +0.49, en emin %90 -> 1.38
+  gurultu_%10    tek 2.47 | hareketli 3.57 | viraj 7.43 | belirsizlik 0.25 der, rho +0.61, en emin %90 -> 1.74
+  bulanik        tek 2.04 | hareketli 3.00 | viraj 6.57 | belirsizlik 0.19 der, rho +0.45, en emin %90 -> 1.34
+  kamera_gizli   tek 3.35 | hareketli 5.32 | viraj 13.32
+    kamera gizli / normal viraj orani: 2.03 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_gru88_tohum0.json  (28.5 sn)
+
+=== h_gru88_tohum1 | gru | birim 88 | dropout 0.1 | 20261116_231333_arac-hiz-komut_kb0.3_duran0.5_gru_cfc88_do0.1_data_v6_birlesik_tohum1
+  normal         tek 2.06 | hareketli 3.17 | viraj 6.95
+  normal_mc      tek 2.06 | hareketli 3.16 | viraj 6.95 | belirsizlik 0.19 der, rho +0.42, en emin %90 -> 1.24
+  hava: gece 2.35 (n=10836, unc 0.19) | yagmur 2.11 (n=8729, unc 0.20) | sis nan (n=0, unc nan) | gunduz_kuru 1.80 (n=10843, unc 0.19)
+  kare_%10       tek 2.10 | hareketli 3.19 | viraj 7.07 | belirsizlik 0.19 der, rho +0.42, en emin %90 -> 1.29
+    kare_%10: 3 maske ort 2.10 (2.10, 2.10, 2.10)
+  kare_%30       tek 2.28 | hareketli 3.33 | viraj 7.42 | belirsizlik 0.22 der, rho +0.37, en emin %90 -> 1.56
+    kare_%30: 3 maske ort 2.29 (2.28, 2.29, 2.29)
+  kare_%50       tek 2.68 | hareketli 3.60 | viraj 8.04 | belirsizlik 0.24 der, rho +0.29, en emin %90 -> 2.06
+    kare_%50: 3 maske ort 2.68 (2.68, 2.68, 2.68)
+  gurultu_%5     tek 2.11 | hareketli 3.24 | viraj 7.27 | belirsizlik 0.21 der, rho +0.42, en emin %90 -> 1.35
+  gurultu_%10    tek 2.22 | hareketli 3.35 | viraj 7.43 | belirsizlik 0.24 der, rho +0.41, en emin %90 -> 1.55
+  bulanik        tek 2.06 | hareketli 3.17 | viraj 6.95 | belirsizlik 0.19 der, rho +0.46, en emin %90 -> 1.23
+  kamera_gizli   tek 3.41 | hareketli 5.38 | viraj 13.23
+    kamera gizli / normal viraj orani: 1.90 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_gru88_tohum1.json  (28.5 sn)
+
+=== h_gru88_tohum2 | gru | birim 88 | dropout 0.1 | 20261120_215723_arac-hiz-komut_kb0.3_duran0.5_gru_cfc88_do0.1_data_v6_birlesik_tohum2
+  normal         tek 2.10 | hareketli 3.18 | viraj 5.95
+  normal_mc      tek 2.10 | hareketli 3.18 | viraj 5.94 | belirsizlik 0.23 der, rho +0.38, en emin %90 -> 1.46
+  hava: gece 2.36 (n=10836, unc 0.23) | yagmur 1.89 (n=8729, unc 0.22) | sis nan (n=0, unc nan) | gunduz_kuru 1.90 (n=10843, unc 0.23)
+  kare_%10       tek 2.10 | hareketli 3.17 | viraj 6.02 | belirsizlik 0.23 der, rho +0.39, en emin %90 -> 1.45
+    kare_%10: 3 maske ort 2.10 (2.10, 2.10, 2.09)
+  kare_%30       tek 2.13 | hareketli 3.19 | viraj 6.23 | belirsizlik 0.24 der, rho +0.39, en emin %90 -> 1.49
+    kare_%30: 3 maske ort 2.13 (2.13, 2.14, 2.13)
+  kare_%50       tek 2.31 | hareketli 3.34 | viraj 6.64 | belirsizlik 0.24 der, rho +0.40, en emin %90 -> 1.71
+    kare_%50: 3 maske ort 2.30 (2.31, 2.30, 2.31)
+  gurultu_%5     tek 2.12 | hareketli 3.18 | viraj 6.01 | belirsizlik 0.23 der, rho +0.43, en emin %90 -> 1.51
+  gurultu_%10    tek 2.22 | hareketli 3.30 | viraj 6.27 | belirsizlik 0.25 der, rho +0.52, en emin %90 -> 1.67
+  bulanik        tek 2.10 | hareketli 3.18 | viraj 5.95 | belirsizlik 0.23 der, rho +0.37, en emin %90 -> 1.46
+  kamera_gizli   tek 2.91 | hareketli 4.59 | viraj 10.72
+    kamera gizli / normal viraj orani: 1.80 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_gru88_tohum2.json  (28.5 sn)
+
+=== h_gru88_tohum3 | gru | birim 88 | dropout 0.1 | 20261121_100156_arac-hiz-komut_kb0.3_duran0.5_gru_cfc88_do0.1_data_v6_birlesik_tohum3
+  normal         tek 1.97 | hareketli 3.05 | viraj 6.78
+  normal_mc      tek 1.97 | hareketli 3.06 | viraj 6.81 | belirsizlik 0.17 der, rho +0.65, en emin %90 -> 1.20
+  hava: gece 2.04 (n=10836, unc 0.17) | yagmur 1.98 (n=8729, unc 0.18) | sis nan (n=0, unc nan) | gunduz_kuru 1.86 (n=10843, unc 0.17)
+  kare_%10       tek 2.00 | hareketli 3.10 | viraj 6.91 | belirsizlik 0.18 der, rho +0.62, en emin %90 -> 1.21
+    kare_%10: 3 maske ort 2.00 (2.00, 2.00, 2.00)
+  kare_%30       tek 2.16 | hareketli 3.31 | viraj 7.26 | belirsizlik 0.22 der, rho +0.61, en emin %90 -> 1.49
+    kare_%30: 3 maske ort 2.15 (2.16, 2.14, 2.14)
+  kare_%50       tek 2.53 | hareketli 3.82 | viraj 7.78 | belirsizlik 0.25 der, rho +0.55, en emin %90 -> 1.96
+    kare_%50: 3 maske ort 2.52 (2.53, 2.50, 2.53)
+  gurultu_%5     tek 2.18 | hareketli 3.31 | viraj 7.42 | belirsizlik 0.21 der, rho +0.58, en emin %90 -> 1.45
+  gurultu_%10    tek 2.58 | hareketli 3.78 | viraj 8.54 | belirsizlik 0.28 der, rho +0.54, en emin %90 -> 1.86
+  bulanik        tek 1.97 | hareketli 3.05 | viraj 6.78 | belirsizlik 0.17 der, rho +0.65, en emin %90 -> 1.21
+  kamera_gizli   tek 3.38 | hareketli 5.36 | viraj 13.32
+    kamera gizli / normal viraj orani: 1.96 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_gru88_tohum3.json  (28.5 sn)
+
+=== h_lstm105_tohum0 | lstm | birim 105 | dropout 0.1 | 20261119_000537_arac-hiz-komut_kb0.3_duran0.5_lstm_cfc105_do0.1_data_v6_birlesik
+  normal         tek 1.96 | hareketli 3.01 | viraj 6.72
+  normal_mc      tek 1.96 | hareketli 3.01 | viraj 6.73 | belirsizlik 0.16 der, rho +0.41, en emin %90 -> 1.48
+  hava: gece 2.01 (n=10836, unc 0.18) | yagmur 1.87 (n=8729, unc 0.17) | sis nan (n=0, unc nan) | gunduz_kuru 1.88 (n=10843, unc 0.16)
+  kare_%10       tek 2.00 | hareketli 3.02 | viraj 6.78 | belirsizlik 0.20 der, rho +0.44, en emin %90 -> 1.62
+    kare_%10: 3 maske ort 1.98 (2.00, 1.98, 1.98)
+  kare_%30       tek 2.13 | hareketli 3.13 | viraj 6.96 | belirsizlik 0.25 der, rho +0.51, en emin %90 -> 1.78
+    kare_%30: 3 maske ort 2.10 (2.13, 2.08, 2.10)
+  kare_%50       tek 2.29 | hareketli 3.37 | viraj 7.42 | belirsizlik 0.23 der, rho +0.43, en emin %90 -> 1.88
+    kare_%50: 3 maske ort 2.27 (2.29, 2.26, 2.27)
+  gurultu_%5     tek 2.08 | hareketli 3.12 | viraj 7.01 | belirsizlik 0.18 der, rho +0.47, en emin %90 -> 1.54
+  gurultu_%10    tek 2.26 | hareketli 3.33 | viraj 7.53 | belirsizlik 0.20 der, rho +0.55, en emin %90 -> 1.79
+  bulanik        tek 1.95 | hareketli 3.01 | viraj 6.72 | belirsizlik 0.16 der, rho +0.42, en emin %90 -> 1.48
+  kamera_gizli   tek 3.25 | hareketli 5.16 | viraj 12.80
+    kamera gizli / normal viraj orani: 1.90 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_lstm105_tohum0.json  (30.4 sn)
+
+=== h_lstm105_tohum1 | lstm | birim 105 | dropout 0.1 | 20261119_030950_arac-hiz-komut_kb0.3_duran0.5_lstm_cfc105_do0.1_data_v6_birlesik_tohum1
+  normal         tek 1.87 | hareketli 2.90 | viraj 6.09
+  normal_mc      tek 1.87 | hareketli 2.90 | viraj 6.10 | belirsizlik 0.14 der, rho +0.49, en emin %90 -> 1.06
+  hava: gece 1.93 (n=10836, unc 0.14) | yagmur 1.65 (n=8729, unc 0.14) | sis nan (n=0, unc nan) | gunduz_kuru 1.90 (n=10843, unc 0.15)
+  kare_%10       tek 1.87 | hareketli 2.89 | viraj 6.12 | belirsizlik 0.15 der, rho +0.51, en emin %90 -> 1.09
+    kare_%10: 3 maske ort 1.87 (1.87, 1.87, 1.87)
+  kare_%30       tek 1.92 | hareketli 2.95 | viraj 6.38 | belirsizlik 0.19 der, rho +0.59, en emin %90 -> 1.26
+    kare_%30: 3 maske ort 1.91 (1.92, 1.91, 1.89)
+  kare_%50       tek 2.01 | hareketli 3.04 | viraj 6.74 | belirsizlik 0.21 der, rho +0.60, en emin %90 -> 1.41
+    kare_%50: 3 maske ort 2.01 (2.01, 2.03, 2.00)
+  gurultu_%5     tek 1.99 | hareketli 3.06 | viraj 6.38 | belirsizlik 0.17 der, rho +0.60, en emin %90 -> 1.25
+  gurultu_%10    tek 2.26 | hareketli 3.39 | viraj 7.03 | belirsizlik 0.20 der, rho +0.71, en emin %90 -> 1.60
+  bulanik        tek 1.87 | hareketli 2.91 | viraj 6.09 | belirsizlik 0.14 der, rho +0.49, en emin %90 -> 1.06
+  kamera_gizli   tek 3.25 | hareketli 5.15 | viraj 12.81
+    kamera gizli / normal viraj orani: 2.10 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_lstm105_tohum1.json  (30.4 sn)
+
+=== h_lstm105_tohum2 | lstm | birim 105 | dropout 0.1 | 20261122_070232_arac-hiz-komut_kb0.3_duran0.5_lstm_cfc105_do0.1_data_v6_birlesik_tohum2
+  normal         tek 2.11 | hareketli 3.26 | viraj 7.20
+  normal_mc      tek 2.11 | hareketli 3.26 | viraj 7.20 | belirsizlik 0.17 der, rho +0.44, en emin %90 -> 1.28
+  hava: gece 2.36 (n=10836, unc 0.16) | yagmur 2.04 (n=8729, unc 0.18) | sis nan (n=0, unc nan) | gunduz_kuru 1.93 (n=10843, unc 0.16)
+  kare_%10       tek 2.13 | hareketli 3.28 | viraj 7.28 | belirsizlik 0.18 der, rho +0.44, en emin %90 -> 1.31
+    kare_%10: 3 maske ort 2.13 (2.13, 2.13, 2.13)
+  kare_%30       tek 2.22 | hareketli 3.34 | viraj 7.52 | belirsizlik 0.22 der, rho +0.48, en emin %90 -> 1.39
+    kare_%30: 3 maske ort 2.23 (2.22, 2.24, 2.22)
+  kare_%50       tek 2.37 | hareketli 3.53 | viraj 8.11 | belirsizlik 0.24 der, rho +0.45, en emin %90 -> 1.56
+    kare_%50: 3 maske ort 2.36 (2.37, 2.35, 2.35)
+  gurultu_%5     tek 2.22 | hareketli 3.35 | viraj 7.40 | belirsizlik 0.20 der, rho +0.44, en emin %90 -> 1.39
+  gurultu_%10    tek 2.70 | hareketli 3.94 | viraj 8.68 | belirsizlik 0.26 der, rho +0.61, en emin %90 -> 1.88
+  bulanik        tek 2.11 | hareketli 3.26 | viraj 7.20 | belirsizlik 0.17 der, rho +0.44, en emin %90 -> 1.28
+  kamera_gizli   tek 3.36 | hareketli 5.33 | viraj 13.29
+    kamera gizli / normal viraj orani: 1.85 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_lstm105_tohum2.json  (30.3 sn)
+
+=== h_lstm39_tohum0 | lstm | birim 39 | dropout 0.1 | 20261117_233428_arac-hiz-komut_kb0.3_duran0.5_lstm_cfc39_do0.1_data_v6_birlesik
+  normal         tek 3.50 | hareketli 3.02 | viraj 5.89
+  normal_mc      tek 3.47 | hareketli 3.02 | viraj 5.89 | belirsizlik 0.17 der, rho +0.62, en emin %90 -> 1.41
+  hava: gece 4.92 (n=10836, unc 0.20) | yagmur 5.30 (n=8729, unc 0.21) | sis nan (n=0, unc nan) | gunduz_kuru 1.94 (n=10843, unc 0.15)
+  kare_%10       tek 3.54 | hareketli 3.05 | viraj 5.99 | belirsizlik 0.18 der, rho +0.61, en emin %90 -> 1.48
+    kare_%10: 3 maske ort 3.56 (3.54, 3.56, 3.57)
+  kare_%30       tek 3.71 | hareketli 3.29 | viraj 6.36 | belirsizlik 0.22 der, rho +0.59, en emin %90 -> 1.63
+    kare_%30: 3 maske ort 3.72 (3.71, 3.72, 3.73)
+  kare_%50       tek 3.84 | hareketli 3.87 | viraj 6.95 | belirsizlik 0.24 der, rho +0.54, en emin %90 -> 2.04
+    kare_%50: 3 maske ort 3.85 (3.84, 3.83, 3.88)
+  gurultu_%5     tek 2.64 | hareketli 3.14 | viraj 6.14 | belirsizlik 0.19 der, rho +0.65, en emin %90 -> 1.50
+  gurultu_%10    tek 2.53 | hareketli 3.40 | viraj 6.80 | belirsizlik 0.22 der, rho +0.69, en emin %90 -> 1.71
+  bulanik        tek 3.49 | hareketli 3.02 | viraj 5.89 | belirsizlik 0.17 der, rho +0.62, en emin %90 -> 1.41
+  kamera_gizli   tek 3.32 | hareketli 5.26 | viraj 13.17
+    kamera gizli / normal viraj orani: 2.24 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_lstm39_tohum0.json  (28.1 sn)
+
+=== h_lstm39_tohum1 | lstm | birim 39 | dropout 0.1 | 20261118_023943_arac-hiz-komut_kb0.3_duran0.5_lstm_cfc39_do0.1_data_v6_birlesik_tohum1
+  normal         tek 2.31 | hareketli 3.04 | viraj 6.60
+  normal_mc      tek 2.36 | hareketli 3.02 | viraj 6.54 | belirsizlik 0.22 der, rho +0.69, en emin %90 -> 1.23
+  hava: gece 2.72 (n=10836, unc 0.26) | yagmur 2.65 (n=8729, unc 0.27) | sis nan (n=0, unc nan) | gunduz_kuru 2.01 (n=10843, unc 0.21)
+  kare_%10       tek 2.51 | hareketli 3.02 | viraj 6.50 | belirsizlik 0.24 der, rho +0.69, en emin %90 -> 1.27
+    kare_%10: 3 maske ort 2.49 (2.51, 2.48, 2.49)
+  kare_%30       tek 2.58 | hareketli 3.06 | viraj 6.54 | belirsizlik 0.26 der, rho +0.66, en emin %90 -> 1.35
+    kare_%30: 3 maske ort 2.58 (2.58, 2.57, 2.58)
+  kare_%50       tek 2.46 | hareketli 3.15 | viraj 6.78 | belirsizlik 0.26 der, rho +0.63, en emin %90 -> 1.42
+    kare_%50: 3 maske ort 2.46 (2.46, 2.44, 2.49)
+  gurultu_%5     tek 2.74 | hareketli 3.06 | viraj 6.43 | belirsizlik 0.26 der, rho +0.71, en emin %90 -> 1.48
+  gurultu_%10    tek 3.89 | hareketli 3.43 | viraj 5.98 | belirsizlik 0.42 der, rho +0.80, en emin %90 -> 2.40
+  bulanik        tek 2.33 | hareketli 3.04 | viraj 6.60 | belirsizlik 0.22 der, rho +0.69, en emin %90 -> 1.22
+  kamera_gizli   tek 3.38 | hareketli 5.37 | viraj 13.12
+    kamera gizli / normal viraj orani: 1.99 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_lstm39_tohum1.json  (28.0 sn)
+
+=== h_lstm39_tohum2 | lstm | birim 39 | dropout 0.1 | 20261121_190001_arac-hiz-komut_kb0.3_duran0.5_lstm_cfc39_do0.1_data_v6_birlesik_tohum2
+  normal         tek 2.04 | hareketli 3.07 | viraj 6.00
+  normal_mc      tek 2.04 | hareketli 3.07 | viraj 5.98 | belirsizlik 0.18 der, rho +0.66, en emin %90 -> 1.36
+  hava: gece 2.24 (n=10836, unc 0.20) | yagmur 2.09 (n=8729, unc 0.20) | sis nan (n=0, unc nan) | gunduz_kuru 1.78 (n=10843, unc 0.17)
+  kare_%10       tek 2.05 | hareketli 3.06 | viraj 5.98 | belirsizlik 0.21 der, rho +0.66, en emin %90 -> 1.36
+    kare_%10: 3 maske ort 2.05 (2.05, 2.05, 2.05)
+  kare_%30       tek 2.12 | hareketli 3.10 | viraj 6.16 | belirsizlik 0.28 der, rho +0.55, en emin %90 -> 1.53
+    kare_%30: 3 maske ort 2.11 (2.12, 2.11, 2.10)
+  kare_%50       tek 2.26 | hareketli 3.20 | viraj 6.44 | belirsizlik 0.32 der, rho +0.48, en emin %90 -> 1.73
+    kare_%50: 3 maske ort 2.26 (2.26, 2.27, 2.26)
+  gurultu_%5     tek 2.02 | hareketli 3.05 | viraj 5.91 | belirsizlik 0.19 der, rho +0.68, en emin %90 -> 1.31
+  gurultu_%10    tek 2.20 | hareketli 3.10 | viraj 6.13 | belirsizlik 0.24 der, rho +0.71, en emin %90 -> 1.55
+  bulanik        tek 2.02 | hareketli 3.04 | viraj 5.98 | belirsizlik 0.18 der, rho +0.65, en emin %90 -> 1.35
+  kamera_gizli   tek 3.17 | hareketli 5.03 | viraj 12.42
+    kamera gizli / normal viraj orani: 2.07 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_lstm39_tohum2.json  (28.1 sn)
+
+=== h_lstm51_tohum0 | lstm | birim 51 | dropout 0.1 | 20261118_115000_arac-hiz-komut_kb0.3_duran0.5_lstm_cfc51_do0.1_data_v6_birlesik
+  normal         tek 1.86 | hareketli 2.87 | viraj 6.27
+  normal_mc      tek 1.87 | hareketli 2.87 | viraj 6.28 | belirsizlik 0.17 der, rho +0.43, en emin %90 -> 1.19
+  hava: gece 2.03 (n=10836, unc 0.16) | yagmur 1.75 (n=8729, unc 0.17) | sis nan (n=0, unc nan) | gunduz_kuru 1.71 (n=10843, unc 0.18)
+  kare_%10       tek 1.90 | hareketli 2.91 | viraj 6.33 | belirsizlik 0.19 der, rho +0.44, en emin %90 -> 1.22
+    kare_%10: 3 maske ort 1.89 (1.90, 1.89, 1.89)
+  kare_%30       tek 2.03 | hareketli 3.02 | viraj 6.51 | belirsizlik 0.24 der, rho +0.46, en emin %90 -> 1.52
+    kare_%30: 3 maske ort 2.03 (2.03, 2.02, 2.02)
+  kare_%50       tek 2.22 | hareketli 3.21 | viraj 6.85 | belirsizlik 0.29 der, rho +0.42, en emin %90 -> 1.78
+    kare_%50: 3 maske ort 2.22 (2.22, 2.21, 2.22)
+  gurultu_%5     tek 1.96 | hareketli 3.01 | viraj 6.59 | belirsizlik 0.18 der, rho +0.45, en emin %90 -> 1.31
+  gurultu_%10    tek 2.20 | hareketli 3.34 | viraj 7.34 | belirsizlik 0.21 der, rho +0.50, en emin %90 -> 1.74
+  bulanik        tek 1.86 | hareketli 2.86 | viraj 6.26 | belirsizlik 0.17 der, rho +0.43, en emin %90 -> 1.19
+  kamera_gizli   tek 2.86 | hareketli 4.46 | viraj 10.50
+    kamera gizli / normal viraj orani: 1.68 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_lstm51_tohum0.json  (28.1 sn)
+
+=== h_lstm51_tohum1 | lstm | birim 51 | dropout 0.1 | 20261118_145529_arac-hiz-komut_kb0.3_duran0.5_lstm_cfc51_do0.1_data_v6_birlesik_tohum1
+  normal         tek 2.00 | hareketli 3.07 | viraj 6.26
+  normal_mc      tek 2.00 | hareketli 3.06 | viraj 6.24 | belirsizlik 0.17 der, rho +0.66, en emin %90 -> 1.21
+  hava: gece 2.19 (n=10836, unc 0.17) | yagmur 1.82 (n=8729, unc 0.18) | sis nan (n=0, unc nan) | gunduz_kuru 1.92 (n=10843, unc 0.17)
+  kare_%10       tek 1.99 | hareketli 3.05 | viraj 6.18 | belirsizlik 0.18 der, rho +0.67, en emin %90 -> 1.17
+    kare_%10: 3 maske ort 2.00 (1.99, 2.01, 1.99)
+  kare_%30       tek 2.01 | hareketli 3.06 | viraj 6.12 | belirsizlik 0.20 der, rho +0.69, en emin %90 -> 1.25
+    kare_%30: 3 maske ort 2.00 (2.01, 2.00, 1.99)
+  kare_%50       tek 2.11 | hareketli 3.17 | viraj 6.30 | belirsizlik 0.23 der, rho +0.66, en emin %90 -> 1.34
+    kare_%50: 3 maske ort 2.10 (2.11, 2.09, 2.10)
+  gurultu_%5     tek 2.03 | hareketli 3.04 | viraj 6.02 | belirsizlik 0.19 der, rho +0.67, en emin %90 -> 1.32
+  gurultu_%10    tek 2.32 | hareketli 3.46 | viraj 6.68 | belirsizlik 0.22 der, rho +0.76, en emin %90 -> 1.70
+  bulanik        tek 2.00 | hareketli 3.07 | viraj 6.26 | belirsizlik 0.17 der, rho +0.66, en emin %90 -> 1.21
+  kamera_gizli   tek 3.39 | hareketli 5.39 | viraj 13.51
+    kamera gizli / normal viraj orani: 2.16 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_lstm51_tohum1.json  (28.1 sn)
+
+=== h_lstm51_tohum2 | lstm | birim 51 | dropout 0.1 | 20261122_010053_arac-hiz-komut_kb0.3_duran0.5_lstm_cfc51_do0.1_data_v6_birlesik_tohum2
+  normal         tek 1.80 | hareketli 2.73 | viraj 5.85
+  normal_mc      tek 1.80 | hareketli 2.74 | viraj 5.87 | belirsizlik 0.19 der, rho +0.38, en emin %90 -> 1.20
+  hava: gece 1.92 (n=10836, unc 0.20) | yagmur 1.67 (n=8729, unc 0.20) | sis nan (n=0, unc nan) | gunduz_kuru 1.69 (n=10843, unc 0.18)
+  kare_%10       tek 1.85 | hareketli 2.76 | viraj 5.90 | belirsizlik 0.22 der, rho +0.38, en emin %90 -> 1.34
+    kare_%10: 3 maske ort 1.85 (1.85, 1.85, 1.85)
+  kare_%30       tek 2.07 | hareketli 2.85 | viraj 6.07 | belirsizlik 0.29 der, rho +0.42, en emin %90 -> 1.57
+    kare_%30: 3 maske ort 2.07 (2.07, 2.07, 2.07)
+  kare_%50       tek 2.27 | hareketli 2.99 | viraj 6.34 | belirsizlik 0.32 der, rho +0.41, en emin %90 -> 1.69
+    kare_%50: 3 maske ort 2.27 (2.27, 2.27, 2.26)
+  gurultu_%5     tek 1.88 | hareketli 2.80 | viraj 5.87 | belirsizlik 0.21 der, rho +0.52, en emin %90 -> 1.30
+  gurultu_%10    tek 2.18 | hareketli 3.02 | viraj 6.21 | belirsizlik 0.26 der, rho +0.65, en emin %90 -> 1.66
+  bulanik        tek 1.80 | hareketli 2.73 | viraj 5.85 | belirsizlik 0.19 der, rho +0.35, en emin %90 -> 1.20
+  kamera_gizli   tek 3.14 | hareketli 4.96 | viraj 12.20
+    kamera gizli / normal viraj orani: 2.09 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_lstm51_tohum2.json  (28.1 sn)
+
+=== h_lstm71_tohum0 | lstm | birim 71 | dropout 0.1 | 20261116_135140_arac-hiz-komut_kb0.3_duran0.5_lstm_cfc71_do0.1_data_v6_birlesik
+  normal         tek 2.08 | hareketli 3.22 | viraj 7.27
+  normal_mc      tek 2.08 | hareketli 3.22 | viraj 7.27 | belirsizlik 0.13 der, rho +0.39, en emin %90 -> 1.22
+  hava: gece 2.24 (n=10836, unc 0.13) | yagmur 2.04 (n=8729, unc 0.13) | sis nan (n=0, unc nan) | gunduz_kuru 1.93 (n=10843, unc 0.13)
+  kare_%10       tek 2.10 | hareketli 3.24 | viraj 7.31 | belirsizlik 0.14 der, rho +0.38, en emin %90 -> 1.28
+    kare_%10: 3 maske ort 2.10 (2.10, 2.10, 2.10)
+  kare_%30       tek 2.19 | hareketli 3.33 | viraj 7.48 | belirsizlik 0.18 der, rho +0.42, en emin %90 -> 1.47
+    kare_%30: 3 maske ort 2.18 (2.19, 2.18, 2.18)
+  kare_%50       tek 2.47 | hareketli 3.54 | viraj 7.90 | belirsizlik 0.22 der, rho +0.52, en emin %90 -> 1.84
+    kare_%50: 3 maske ort 2.46 (2.47, 2.45, 2.47)
+  gurultu_%5     tek 2.08 | hareketli 3.21 | viraj 7.02 | belirsizlik 0.14 der, rho +0.39, en emin %90 -> 1.33
+  gurultu_%10    tek 2.24 | hareketli 3.40 | viraj 6.79 | belirsizlik 0.19 der, rho +0.55, en emin %90 -> 1.67
+  bulanik        tek 2.09 | hareketli 3.23 | viraj 7.27 | belirsizlik 0.13 der, rho +0.39, en emin %90 -> 1.22
+  kamera_gizli   tek 3.34 | hareketli 5.29 | viraj 13.19
+    kamera gizli / normal viraj orani: 1.82 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_lstm71_tohum0.json  (28.6 sn)
+
+=== h_lstm71_tohum1 | lstm | birim 71 | dropout 0.1 | 20261116_165731_arac-hiz-komut_kb0.3_duran0.5_lstm_cfc71_do0.1_data_v6_birlesik_tohum1
+  normal         tek 1.87 | hareketli 2.87 | viraj 6.23
+  normal_mc      tek 1.87 | hareketli 2.87 | viraj 6.24 | belirsizlik 0.18 der, rho +0.61, en emin %90 -> 1.24
+  hava: gece 1.99 (n=10836, unc 0.17) | yagmur 1.74 (n=8729, unc 0.18) | sis nan (n=0, unc nan) | gunduz_kuru 1.79 (n=10843, unc 0.18)
+  kare_%10       tek 1.89 | hareketli 2.89 | viraj 6.31 | belirsizlik 0.18 der, rho +0.59, en emin %90 -> 1.25
+    kare_%10: 3 maske ort 1.89 (1.89, 1.89, 1.89)
+  kare_%30       tek 1.99 | hareketli 2.98 | viraj 6.57 | belirsizlik 0.22 der, rho +0.58, en emin %90 -> 1.37
+    kare_%30: 3 maske ort 1.98 (1.99, 1.98, 1.97)
+  kare_%50       tek 2.17 | hareketli 3.14 | viraj 7.05 | belirsizlik 0.25 der, rho +0.51, en emin %90 -> 1.54
+    kare_%50: 3 maske ort 2.16 (2.17, 2.16, 2.17)
+  gurultu_%5     tek 1.93 | hareketli 2.93 | viraj 6.40 | belirsizlik 0.18 der, rho +0.62, en emin %90 -> 1.31
+  gurultu_%10    tek 2.14 | hareketli 3.25 | viraj 7.36 | belirsizlik 0.19 der, rho +0.62, en emin %90 -> 1.61
+  bulanik        tek 1.87 | hareketli 2.87 | viraj 6.23 | belirsizlik 0.18 der, rho +0.61, en emin %90 -> 1.24
+  kamera_gizli   tek 3.18 | hareketli 5.04 | viraj 12.56
+    kamera gizli / normal viraj orani: 2.02 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_lstm71_tohum1.json  (28.5 sn)
+
+=== h_lstm71_tohum2 | lstm | birim 71 | dropout 0.1 | 20261120_185241_arac-hiz-komut_kb0.3_duran0.5_lstm_cfc71_do0.1_data_v6_birlesik_tohum2
+  normal         tek 2.23 | hareketli 3.48 | viraj 8.19
+  normal_mc      tek 2.23 | hareketli 3.48 | viraj 8.20 | belirsizlik 0.14 der, rho +0.59, en emin %90 -> 1.14
+  hava: gece 2.44 (n=10836, unc 0.14) | yagmur 2.14 (n=8729, unc 0.14) | sis nan (n=0, unc nan) | gunduz_kuru 2.15 (n=10843, unc 0.14)
+  kare_%10       tek 2.24 | hareketli 3.48 | viraj 8.19 | belirsizlik 0.15 der, rho +0.59, en emin %90 -> 1.17
+    kare_%10: 3 maske ort 2.24 (2.24, 2.24, 2.24)
+  kare_%30       tek 2.29 | hareketli 3.52 | viraj 8.23 | belirsizlik 0.18 der, rho +0.56, en emin %90 -> 1.32
+    kare_%30: 3 maske ort 2.28 (2.29, 2.29, 2.28)
+  kare_%50       tek 2.40 | hareketli 3.65 | viraj 8.45 | belirsizlik 0.21 der, rho +0.51, en emin %90 -> 1.55
+    kare_%50: 3 maske ort 2.39 (2.40, 2.38, 2.41)
+  gurultu_%5     tek 2.28 | hareketli 3.55 | viraj 8.42 | belirsizlik 0.15 der, rho +0.63, en emin %90 -> 1.26
+  gurultu_%10    tek 2.44 | hareketli 3.79 | viraj 9.02 | belirsizlik 0.16 der, rho +0.68, en emin %90 -> 1.48
+  bulanik        tek 2.23 | hareketli 3.48 | viraj 8.19 | belirsizlik 0.14 der, rho +0.59, en emin %90 -> 1.14
+  kamera_gizli   tek 3.39 | hareketli 5.36 | viraj 13.37
+    kamera gizli / normal viraj orani: 1.63 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_lstm71_tohum2.json  (28.5 sn)
+
+=== h_lstm71_tohum3 | lstm | birim 71 | dropout 0.1 | 20261121_065714_arac-hiz-komut_kb0.3_duran0.5_lstm_cfc71_do0.1_data_v6_birlesik_tohum3
+  normal         tek 1.92 | hareketli 2.93 | viraj 6.30
+  normal_mc      tek 1.93 | hareketli 2.94 | viraj 6.32 | belirsizlik 0.17 der, rho +0.45, en emin %90 -> 1.22
+  hava: gece 2.02 (n=10836, unc 0.19) | yagmur 1.79 (n=8729, unc 0.20) | sis nan (n=0, unc nan) | gunduz_kuru 1.88 (n=10843, unc 0.16)
+  kare_%10       tek 1.95 | hareketli 2.96 | viraj 6.36 | belirsizlik 0.19 der, rho +0.42, en emin %90 -> 1.29
+    kare_%10: 3 maske ort 1.94 (1.95, 1.94, 1.94)
+  kare_%30       tek 2.07 | hareketli 3.04 | viraj 6.55 | belirsizlik 0.27 der, rho +0.45, en emin %90 -> 1.56
+    kare_%30: 3 maske ort 2.07 (2.07, 2.07, 2.06)
+  kare_%50       tek 2.40 | hareketli 3.19 | viraj 6.90 | belirsizlik 0.31 der, rho +0.50, en emin %90 -> 1.92
+    kare_%50: 3 maske ort 2.38 (2.40, 2.38, 2.37)
+  gurultu_%5     tek 1.99 | hareketli 2.97 | viraj 6.26 | belirsizlik 0.20 der, rho +0.37, en emin %90 -> 1.42
+  gurultu_%10    tek 2.33 | hareketli 3.38 | viraj 6.95 | belirsizlik 0.25 der, rho +0.43, en emin %90 -> 1.78
+  bulanik        tek 1.91 | hareketli 2.92 | viraj 6.27 | belirsizlik 0.17 der, rho +0.45, en emin %90 -> 1.22
+  kamera_gizli   tek 3.31 | hareketli 5.25 | viraj 13.09
+    kamera gizli / normal viraj orani: 2.08 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_lstm71_tohum3.json  (28.6 sn)
+
+=== h_yok448_tohum0 | yok | birim 448 | dropout 0.1 | 20261117_022504_arac-hiz-komut_kb0.3_duran0.5_yok_cfc448_do0.1_data_v6_birlesik
+  normal         tek 3.01 | hareketli 3.26 | viraj 7.10
+  normal_mc      tek 3.03 | hareketli 3.27 | viraj 7.10 | belirsizlik 0.28 der, rho +0.65, en emin %90 -> 1.49
+  hava: gece 3.76 (n=10836, unc 0.30) | yagmur 4.01 (n=8729, unc 0.39) | sis nan (n=0, unc nan) | gunduz_kuru 2.42 (n=10843, unc 0.26)
+  kare_%10       tek 3.03 | hareketli 3.26 | viraj 7.09 | belirsizlik 0.28 der, rho +0.65, en emin %90 -> 1.48
+    kare_%10: 3 maske ort 3.02 (3.03, 3.01, 3.01)
+  kare_%30       tek 3.04 | hareketli 3.27 | viraj 7.11 | belirsizlik 0.28 der, rho +0.65, en emin %90 -> 1.47
+    kare_%30: 3 maske ort 3.02 (3.04, 3.01, 3.01)
+  kare_%50       tek 3.06 | hareketli 3.27 | viraj 7.11 | belirsizlik 0.28 der, rho +0.65, en emin %90 -> 1.48
+    kare_%50: 3 maske ort 3.02 (3.06, 3.01, 3.01)
+  gurultu_%5     tek 3.04 | hareketli 3.35 | viraj 6.79 | belirsizlik 0.32 der, rho +0.70, en emin %90 -> 1.59
+  gurultu_%10    tek 3.66 | hareketli 4.29 | viraj 6.91 | belirsizlik 0.48 der, rho +0.78, en emin %90 -> 2.38
+  bulanik        tek 3.11 | hareketli 3.26 | viraj 7.09 | belirsizlik 0.29 der, rho +0.63, en emin %90 -> 1.48
+  kamera_gizli   tek 3.31 | hareketli 4.82 | viraj 11.71
+    kamera gizli / normal viraj orani: 1.65 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_yok448_tohum0.json  (26.9 sn)
+
+=== h_yok448_tohum1 | yok | birim 448 | dropout 0.1 | 20261117_052152_arac-hiz-komut_kb0.3_duran0.5_yok_cfc448_do0.1_data_v6_birlesik_tohum1
+  normal         tek 2.11 | hareketli 3.02 | viraj 6.61
+  normal_mc      tek 2.15 | hareketli 3.02 | viraj 6.64 | belirsizlik 0.24 der, rho +0.83, en emin %90 -> 1.39
+  hava: gece 2.37 (n=10836, unc 0.31) | yagmur 2.15 (n=8729, unc 0.32) | sis nan (n=0, unc nan) | gunduz_kuru 1.95 (n=10843, unc 0.19)
+  kare_%10       tek 2.15 | hareketli 3.02 | viraj 6.64 | belirsizlik 0.24 der, rho +0.83, en emin %90 -> 1.37
+    kare_%10: 3 maske ort 2.13 (2.15, 2.11, 2.11)
+  kare_%30       tek 2.15 | hareketli 3.03 | viraj 6.65 | belirsizlik 0.24 der, rho +0.83, en emin %90 -> 1.41
+    kare_%30: 3 maske ort 2.13 (2.15, 2.11, 2.11)
+  kare_%50       tek 2.15 | hareketli 3.03 | viraj 6.65 | belirsizlik 0.24 der, rho +0.83, en emin %90 -> 1.42
+    kare_%50: 3 maske ort 2.13 (2.15, 2.11, 2.11)
+  gurultu_%5     tek 2.28 | hareketli 3.15 | viraj 6.74 | belirsizlik 0.28 der, rho +0.83, en emin %90 -> 1.60
+  gurultu_%10    tek 3.02 | hareketli 3.96 | viraj 7.91 | belirsizlik 0.47 der, rho +0.76, en emin %90 -> 2.61
+  bulanik        tek 2.10 | hareketli 3.02 | viraj 6.61 | belirsizlik 0.24 der, rho +0.82, en emin %90 -> 1.39
+  kamera_gizli   tek 3.33 | hareketli 5.29 | viraj 13.26
+    kamera gizli / normal viraj orani: 2.01 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_yok448_tohum1.json  (26.9 sn)
+
+=== h_yok448_tohum2 | yok | birim 448 | dropout 0.1 | 20261121_010354_arac-hiz-komut_kb0.3_duran0.5_yok_cfc448_do0.1_data_v6_birlesik_tohum2
+  normal         tek 3.29 | hareketli 3.09 | viraj 7.03
+  normal_mc      tek 3.33 | hareketli 3.11 | viraj 7.09 | belirsizlik 0.30 der, rho +0.78, en emin %90 -> 1.52
+  hava: gece 4.58 (n=10836, unc 0.43) | yagmur 4.81 (n=8729, unc 0.47) | sis nan (n=0, unc nan) | gunduz_kuru 1.94 (n=10843, unc 0.19)
+  kare_%10       tek 3.33 | hareketli 3.11 | viraj 7.09 | belirsizlik 0.30 der, rho +0.78, en emin %90 -> 1.50
+    kare_%10: 3 maske ort 3.30 (3.33, 3.29, 3.29)
+  kare_%30       tek 3.33 | hareketli 3.10 | viraj 7.07 | belirsizlik 0.30 der, rho +0.78, en emin %90 -> 1.50
+    kare_%30: 3 maske ort 3.30 (3.33, 3.29, 3.29)
+  kare_%50       tek 3.32 | hareketli 3.10 | viraj 7.08 | belirsizlik 0.30 der, rho +0.78, en emin %90 -> 1.49
+    kare_%50: 3 maske ort 3.30 (3.32, 3.29, 3.29)
+  gurultu_%5     tek 3.31 | hareketli 3.31 | viraj 7.30 | belirsizlik 0.40 der, rho +0.77, en emin %90 -> 1.86
+  gurultu_%10    tek 4.16 | hareketli 4.20 | viraj 8.43 | belirsizlik 0.76 der, rho +0.75, en emin %90 -> 2.96
+  bulanik        tek 3.23 | hareketli 3.09 | viraj 7.03 | belirsizlik 0.30 der, rho +0.78, en emin %90 -> 1.51
+  kamera_gizli   tek 3.39 | hareketli 5.39 | viraj 13.50
+    kamera gizli / normal viraj orani: 1.92 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_yok448_tohum2.json  (26.9 sn)
+
+=== h_yok448_tohum3 | yok | birim 448 | dropout 0.1 | 20261121_130634_arac-hiz-komut_kb0.3_duran0.5_yok_cfc448_do0.1_data_v6_birlesik_tohum3
+  normal         tek 1.94 | hareketli 2.91 | viraj 6.29
+  normal_mc      tek 1.95 | hareketli 2.92 | viraj 6.31 | belirsizlik 0.22 der, rho +0.34, en emin %90 -> 1.41
+  hava: gece 2.09 (n=10836, unc 0.24) | yagmur 1.85 (n=8729, unc 0.24) | sis nan (n=0, unc nan) | gunduz_kuru 1.85 (n=10843, unc 0.21)
+  kare_%10       tek 1.95 | hareketli 2.92 | viraj 6.32 | belirsizlik 0.22 der, rho +0.34, en emin %90 -> 1.41
+    kare_%10: 3 maske ort 1.94 (1.95, 1.94, 1.94)
+  kare_%30       tek 1.95 | hareketli 2.92 | viraj 6.31 | belirsizlik 0.22 der, rho +0.34, en emin %90 -> 1.42
+    kare_%30: 3 maske ort 1.94 (1.95, 1.94, 1.94)
+  kare_%50       tek 1.95 | hareketli 2.92 | viraj 6.32 | belirsizlik 0.22 der, rho +0.35, en emin %90 -> 1.40
+    kare_%50: 3 maske ort 1.94 (1.95, 1.94, 1.94)
+  gurultu_%5     tek 2.05 | hareketli 3.08 | viraj 6.58 | belirsizlik 0.27 der, rho +0.45, en emin %90 -> 1.52
+  gurultu_%10    tek 3.00 | hareketli 3.76 | viraj 7.25 | belirsizlik 0.51 der, rho +0.70, en emin %90 -> 2.43
+  bulanik        tek 1.94 | hareketli 2.91 | viraj 6.29 | belirsizlik 0.22 der, rho +0.33, en emin %90 -> 1.41
+  kamera_gizli   tek 3.27 | hareketli 5.17 | viraj 12.91
+    kamera gizli / normal viraj orani: 2.05 (esik 1.5)
+  kaydedildi: sonuclar/makale_olcum_test/h_yok448_tohum3.json  (27.0 sn)
+
+===== OZET (tekerlek acisi RMSE, derece) =====
+etiket             hucre birim  normal  kare30  kare50   gur10    gece    rho  emin90
+h_cfc128_tohum0    cfc     128    1.93    2.01    2.26    2.24    2.04  +0.56    1.54
+h_cfc128_tohum1    cfc     128    2.02    2.30    2.68    2.40    2.15  +0.68    1.28
+h_cfc128_tohum2    cfc     128    2.20    2.49    2.77    2.42    2.43  +0.60    1.63
+h_cfc16_tohum0     cfc      16    3.80    4.00    4.05    2.60    2.21  +0.45    1.65
+h_cfc16_tohum1     cfc      16    1.93    2.01    2.11    2.16    2.14  +0.29    1.27
+h_cfc16_tohum2     cfc      16    1.95    1.99    2.07    2.48    2.18  +0.71    1.48
+h_cfc32_tohum0     cfc      32    1.99    2.44    2.54    2.15    1.94  +0.73    1.35
+h_cfc32_tohum1     cfc      32    1.95    2.10    2.19    2.47    2.21  +0.76    1.46
+h_cfc32_tohum2     cfc      32    2.09    2.12    2.20    2.29    2.17  +0.12    1.72
+h_cfc64_tohum0     cfc      64    1.89    1.93    1.99    2.26    1.92  +0.19    1.36
+h_cfc64_tohum1     cfc      64    2.01    2.03    2.08    2.43    2.12  +0.61    1.55
+h_cfc64_tohum2     cfc      64    2.04    2.10    2.24    2.35    2.23  +0.34    1.68
+h_cfc64_tohum3     cfc      64    2.03    2.17    2.30    2.31    2.28  +0.57    1.48
+h_gru88_tohum0     gru      88    2.04    2.30    2.48    2.47    2.26  +0.46    1.34
+h_gru88_tohum1     gru      88    2.06    2.29    2.68    2.22    2.35  +0.42    1.24
+h_gru88_tohum2     gru      88    2.10    2.13    2.30    2.22    2.36  +0.38    1.46
+h_gru88_tohum3     gru      88    1.97    2.15    2.52    2.58    2.04  +0.65    1.20
+h_lstm105_tohum0   lstm    105    1.96    2.10    2.27    2.26    2.01  +0.41    1.48
+h_lstm105_tohum1   lstm    105    1.87    1.91    2.01    2.26    1.93  +0.49    1.06
+h_lstm105_tohum2   lstm    105    2.11    2.23    2.36    2.70    2.36  +0.44    1.28
+h_lstm39_tohum0    lstm     39    3.50    3.72    3.85    2.53    4.92  +0.62    1.41
+h_lstm39_tohum1    lstm     39    2.31    2.58    2.46    3.89    2.72  +0.69    1.23
+h_lstm39_tohum2    lstm     39    2.04    2.11    2.26    2.20    2.24  +0.66    1.36
+h_lstm51_tohum0    lstm     51    1.86    2.03    2.22    2.20    2.03  +0.43    1.19
+h_lstm51_tohum1    lstm     51    2.00    2.00    2.10    2.32    2.19  +0.66    1.21
+h_lstm51_tohum2    lstm     51    1.80    2.07    2.27    2.18    1.92  +0.38    1.20
+h_lstm71_tohum0    lstm     71    2.08    2.18    2.46    2.24    2.24  +0.39    1.22
+h_lstm71_tohum1    lstm     71    1.87    1.98    2.16    2.14    1.99  +0.61    1.24
+h_lstm71_tohum2    lstm     71    2.23    2.28    2.39    2.44    2.44  +0.59    1.14
+h_lstm71_tohum3    lstm     71    1.92    2.07    2.38    2.33    2.02  +0.45    1.22
+h_yok448_tohum0    yok     448    3.01    3.02    3.02    3.66    3.76  +0.65    1.49
+h_yok448_tohum1    yok     448    2.11    2.13    2.13    3.02    2.37  +0.83    1.39
+h_yok448_tohum2    yok     448    3.29    3.30    3.30    4.16    4.58  +0.78    1.52
+h_yok448_tohum3    yok     448    1.94    1.94    1.94    3.00    2.09  +0.34    1.41

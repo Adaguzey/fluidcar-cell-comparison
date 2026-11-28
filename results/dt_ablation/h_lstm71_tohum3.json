@@ -1,0 +1,112 @@
+{
+  "etiket": "h_lstm71_tohum3",
+  "model": "sonuclar/20261121_065714_arac-hiz-komut_kb0.3_duran0.5_lstm_cfc71_do0.1_data_v6_birlesik_tohum3/en_iyi_model.pt",
+  "hucre": "lstm",
+  "birim": 71,
+  "veri": "data_gelistirme_v7",
+  "normal": 1.9518493184497472,
+  "kare": {
+    "kare_%30": {
+      "dt_gercek": 2.071226552224855,
+      "dt_sabit": 2.0571220448256002,
+      "fark_sabit_eksi_gercek": -0.014104507399254729,
+      "fark_ga": [
+        -0.02001283071822204,
+        -0.008763952730616293
+      ],
+      "artis_gercek": 0.11937723377510778,
+      "artis_sabit": 0.10527272637585305
+    },
+    "kare_%50": {
+      "dt_gercek": 2.3753804926578184,
+      "dt_sabit": 2.253198360428641,
+      "fark_sabit_eksi_gercek": -0.1221821322291774,
+      "fark_ga": [
+        -0.14969134899838646,
+        -0.09887846228733607
+      ],
+      "artis_gercek": 0.4235311742080712,
+      "artis_sabit": 0.3013490419788938
+    }
+  },
+  "duran": {
+    "oran": 0.5414724209554581,
+    "rmse": 0.6483285863961046,
+    "tahmin_ort": -0.1679923849893139,
+    "tahmin_mutlak_ort": 0.22962105427179139,
+    "hedef_mutlak_ort": 0.021444892815157747,
+    "oturum": {
+      "20261104_163919_ClearSunset": {
+        "rmse": 0.636926731297093,
+        "tahmin_ort": -0.26508906342577593,
+        "tahmin_mutlak_ort": 0.32314164834471715,
+        "hedef_mutlak_ort": 0.027369985253315417,
+        "n": 1326
+      },
+      "20261104_164121_MidRainyNoon": {
+        "rmse": 0.7254412823556488,
+        "tahmin_ort": -0.06437055528793141,
+        "tahmin_mutlak_ort": 0.23078250777347042,
+        "hedef_mutlak_ort": 0.03358485209359005,
+        "n": 1276
+      },
+      "20261104_164331_ClearNoon": {
+        "rmse": 0.289150868444436,
+        "tahmin_ort": -0.1942836205711241,
+        "tahmin_mutlak_ort": 0.2041014459088621,
+        "hedef_mutlak_ort": 0.006438506527110609,
+        "n": 1470
+      },
+      "20261104_164511_ClearNight": {
+        "rmse": 0.526691501281576,
+        "tahmin_ort": -0.23878427360873594,
+        "tahmin_mutlak_ort": 0.24822760689923096,
+        "hedef_mutlak_ort": 0.02889404231287763,
+        "n": 1298
+      },
+      "20261104_164732_SoftRainNoon": {
+        "rmse": 0.2224035496248085,
+        "tahmin_ort": -0.1573972328716921,
+        "tahmin_mutlak_ort": 0.17189006863187617,
+        "hedef_mutlak_ort": 0.00655083631173398,
+        "n": 1278
+      },
+      "20261104_164942_ClearNoon": {
+        "rmse": 0.26252913761620367,
+        "tahmin_ort": -0.1553607186259098,
+        "tahmin_mutlak_ort": 0.175033619523708,
+        "hedef_mutlak_ort": 0.0016235844596100956,
+        "n": 1366
+      },
+      "20261104_165125_ClearSunset": {
+        "rmse": 0.87912822259371,
+        "tahmin_ort": -0.14715210184326713,
+        "tahmin_mutlak_ort": 0.16153821038166827,
+        "hedef_mutlak_ort": 0.06044319631654604,
+        "n": 732
+      },
+      "20261104_165318_ClearNight": {
+        "rmse": 1.2450074680325158,
+        "tahmin_ort": -0.19818674034153744,
+        "tahmin_mutlak_ort": 0.29079829403897195,
+        "hedef_mutlak_ort": 0.08593354272150115,
+        "n": 757
+      },
+      "20261104_165542_CloudyNight": {
+        "rmse": 0.6770815488125225,
+        "tahmin_ort": -0.14407566006660555,
+        "tahmin_mutlak_ort": 0.22816574775321646,
+        "hedef_mutlak_ort": 0.002589966455540348,
+        "n": 1483
+      },
+      "20261104_165818_SoftRainNight": {
+        "rmse": 0.9427421798911584,
+        "tahmin_ort": -0.07617653980719982,
+        "tahmin_mutlak_ort": 0.2858660514245459,
+        "hedef_mutlak_ort": 0.0023184931606077645,
+        "n": 745
+      }
+    }
+  },
+  "sure_sn": 4.6
+}

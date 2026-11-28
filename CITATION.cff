@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper below."
+title: "Does the recurrent cell matter? Code and results"
+authors:
+  - family-names: "Çalta"
+    given-names: "Zeynep Yağmur"
+    orcid: "https://orcid.org/0009-0005-1309-3095"
+    affiliation: "Ada Güzey Mühendislik Yazılım Mekatronik San. ve Tic. Ltd. Şti., Sivas, Türkiye"
+  - family-names: "Güzey"
+    given-names: "Hacı Mehmet"
+    orcid: "https://orcid.org/0000-0002-2215-9536"
+    affiliation: "Ada Güzey Mühendislik Yazılım Mekatronik San. ve Tic. Ltd. Şti., Sivas, Türkiye"
+date-released: "2026-11-28"
+license: MIT
+repository-code: "https://github.com/Adaguzey/fluidcar-cell-comparison"
+url: "https://osf.io/rzd7k"
+preferred-citation:
+  type: article
+  title: "Does the recurrent cell matter? A parameter-matched, pre-registered comparison of liquid and gated recurrent cells in shadow-mode driver-mimic models under missing frames, distribution shift and uncertainty"
+  authors:
+    - family-names: "Çalta"
+      given-names: "Zeynep Yağmur"
+    - family-names: "Güzey"
+      given-names: "Hacı Mehmet"
+  year: 2026
+  journal: "Expert Systems (submitted)"

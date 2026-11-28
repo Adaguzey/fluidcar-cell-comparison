@@ -1,0 +1,174 @@
+=== makale_kiyas | 34 model | 12 oturum | B=10000 | esdegerlik esigi 0.1 deg ===
+  tohumlar: CfC-16: 3, CfC-32: 3, CfC-64: 4, CfC-128: 3, GRU-88: 4, LSTM-39: 3, LSTM-51: 3, LSTM-71: 4, LSTM-105: 3, Memoryless-448: 4
+
+--- 0) Saglama (npz RMSE vs json tek, normal kosul) ---
+  h_cfc16_tohum0     npz 3.7961  json 3.7961  OK
+  h_cfc16_tohum1     npz 1.9279  json 1.9279  OK
+  h_cfc16_tohum2     npz 1.9452  json 1.9452  OK
+  h_cfc32_tohum0     npz 1.9889  json 1.9889  OK
+  h_cfc32_tohum1     npz 1.9519  json 1.9519  OK
+  h_cfc32_tohum2     npz 2.0913  json 2.0913  OK
+  h_cfc64_tohum0     npz 1.8949  json 1.8949  OK
+  h_cfc64_tohum1     npz 2.0121  json 2.0121  OK
+  h_cfc64_tohum2     npz 2.0435  json 2.0435  OK
+  h_cfc64_tohum3     npz 2.0285  json 2.0285  OK
+  h_cfc128_tohum0    npz 1.9291  json 1.9291  OK
+  h_cfc128_tohum1    npz 2.0250  json 2.0250  OK
+  h_cfc128_tohum2    npz 2.2024  json 2.2024  OK
+  h_gru88_tohum0     npz 2.0394  json 2.0394  OK
+  h_gru88_tohum1     npz 2.0599  json 2.0599  OK
+  h_gru88_tohum2     npz 2.0966  json 2.0966  OK
+  h_gru88_tohum3     npz 1.9679  json 1.9679  OK
+  h_lstm39_tohum0    npz 3.4966  json 3.4966  OK
+  h_lstm39_tohum1    npz 2.3117  json 2.3117  OK
+  h_lstm39_tohum2    npz 2.0401  json 2.0401  OK
+  h_lstm51_tohum0    npz 1.8622  json 1.8622  OK
+  h_lstm51_tohum1    npz 2.0049  json 2.0049  OK
+  h_lstm51_tohum2    npz 1.7976  json 1.7976  OK
+  h_lstm71_tohum0    npz 2.0840  json 2.0840  OK
+  h_lstm71_tohum1    npz 1.8730  json 1.8730  OK
+  h_lstm71_tohum2    npz 2.2276  json 2.2276  OK
+  h_lstm71_tohum3    npz 1.9209  json 1.9209  OK
+  h_lstm105_tohum0   npz 1.9552  json 1.9552  OK
+  h_lstm105_tohum1   npz 1.8672  json 1.8672  OK
+  h_lstm105_tohum2   npz 2.1067  json 2.1067  OK
+  h_yok448_tohum0    npz 3.0079  json 3.0079  OK
+  h_yok448_tohum1    npz 2.1142  json 2.1142  OK
+  h_yok448_tohum2    npz 3.2850  json 3.2850  OK
+  h_yok448_tohum3    npz 1.9379  json 1.9379  OK
+
+--- 1) Tohum tablosu, referans boyut: normal | artis kare-50% | artis gurultu-10% | anonimlestirme farki ---
+  CfC-64         tohum 0: normal 1.895 | kare50 +0.082 | gur10 +0.366 | bulanik -0.0009
+  CfC-64         tohum 1: normal 2.012 | kare50 +0.059 | gur10 +0.414 | bulanik +0.0014
+  CfC-64         tohum 2: normal 2.043 | kare50 +0.192 | gur10 +0.305 | bulanik +0.0006
+  CfC-64         tohum 3: normal 2.028 | kare50 +0.247 | gur10 +0.284 | bulanik -0.0008
+  CfC-64         ORT+-STD (4 tohum): normal 1.995+-0.068 | kare50 +0.145+-0.089 | gur10 +0.342+-0.059
+  LSTM-71        tohum 0: normal 2.084 | kare50 +0.381 | gur10 +0.153 | bulanik +0.0013
+  LSTM-71        tohum 1: normal 1.873 | kare50 +0.294 | gur10 +0.265 | bulanik +0.0005
+  LSTM-71        tohum 2: normal 2.228 | kare50 +0.172 | gur10 +0.217 | bulanik +0.0003
+  LSTM-71        tohum 3: normal 1.921 | kare50 +0.479 | gur10 +0.412 | bulanik -0.0069
+  LSTM-71        ORT+-STD (4 tohum): normal 2.026+-0.162 | kare50 +0.332+-0.131 | gur10 +0.262+-0.110
+  GRU-88         tohum 0: normal 2.039 | kare50 +0.446 | gur10 +0.430 | bulanik +0.0040
+  GRU-88         tohum 1: normal 2.060 | kare50 +0.616 | gur10 +0.163 | bulanik +0.0003
+  GRU-88         tohum 2: normal 2.097 | kare50 +0.214 | gur10 +0.122 | bulanik +0.0010
+  GRU-88         tohum 3: normal 1.968 | kare50 +0.558 | gur10 +0.610 | bulanik +0.0005
+  GRU-88         ORT+-STD (4 tohum): normal 2.041+-0.054 | kare50 +0.458+-0.178 | gur10 +0.331+-0.230
+  Memoryless-448 tohum 0: normal 3.008 | kare50 +0.049 | gur10 +0.649 | bulanik +0.1021
+  Memoryless-448 tohum 1: normal 2.114 | kare50 +0.033 | gur10 +0.910 | bulanik -0.0141
+  Memoryless-448 tohum 2: normal 3.285 | kare50 +0.038 | gur10 +0.872 | bulanik -0.0568
+  Memoryless-448 tohum 3: normal 1.938 | kare50 +0.017 | gur10 +1.059 | bulanik +0.0009
+  Memoryless-448 ORT+-STD (4 tohum): normal 2.586+-0.661 | kare50 +0.034+-0.013 | gur10 +0.872+-0.170
+
+--- 2) Referans boyut: hucre farki (A - B), tum tohumlarin ortalamasi, oturum-duzeyi eslestirilmis bootstrap ---
+  CfC-64 - LSTM-71  (4 vs 4 tohum)
+    clean        A 1.995  B 2.026  fark -0.032  GA [-0.103, +0.039]  -> belirsiz
+    frames -10%  A 2.002  B 2.045  fark -0.043  GA [-0.110, +0.019]  -> belirsiz
+    frames -30%  A 2.054  B 2.134  fark -0.080  GA [-0.138, -0.021]  -> farkli (GA 0'i disliyor)
+    frames -50%  A 2.140  B 2.358  fark -0.218  GA [-0.278, -0.153]  -> farkli (GA 0'i disliyor)
+    noise 5%     A 2.083  B 2.068  fark +0.015  GA [-0.064, +0.090]  -> esdeger (GA tamamen +-0.10 icinde)
+    noise 10%    A 2.337  B 2.288  fark +0.049  GA [-0.044, +0.136]  -> belirsiz
+    anonymised   A 1.995  B 2.025  fark -0.030  GA [-0.102, +0.041]  -> belirsiz
+  CfC-64 - GRU-88  (4 vs 4 tohum)
+    clean        A 1.995  B 2.041  fark -0.046  GA [-0.109, +0.017]  -> belirsiz
+    frames -10%  A 2.002  B 2.077  fark -0.074  GA [-0.153, -0.004]  -> farkli (GA 0'i disliyor)
+    frames -30%  A 2.054  B 2.222  fark -0.168  GA [-0.298, -0.065]  -> farkli (GA 0'i disliyor)
+    frames -50%  A 2.140  B 2.499  fark -0.359  GA [-0.466, -0.274]  -> farkli (GA 0'i disliyor)
+    noise 5%     A 2.083  B 2.140  fark -0.057  GA [-0.140, +0.023]  -> belirsiz
+    noise 10%    A 2.337  B 2.372  fark -0.035  GA [-0.152, +0.075]  -> belirsiz
+    anonymised   A 1.995  B 2.042  fark -0.048  GA [-0.111, +0.017]  -> belirsiz
+  CfC-64 - Memoryless-448  (4 vs 4 tohum)
+    clean        A 1.995  B 2.586  fark -0.592  GA [-1.362, -0.007]  -> farkli (GA 0'i disliyor)
+    frames -10%  A 2.002  B 2.615  fark -0.613  GA [-1.413, -0.006]  -> farkli (GA 0'i disliyor)
+    frames -30%  A 2.054  B 2.618  fark -0.564  GA [-1.367, +0.045]  -> belirsiz
+    frames -50%  A 2.140  B 2.621  fark -0.481  GA [-1.278, +0.132]  -> belirsiz
+    noise 5%     A 2.083  B 2.669  fark -0.586  GA [-1.253, -0.095]  -> farkli (GA 0'i disliyor)
+    noise 10%    A 2.337  B 3.459  fark -1.122  GA [-1.614, -0.746]  -> farkli (GA 0'i disliyor)
+    anonymised   A 1.995  B 2.594  fark -0.599  GA [-1.346, -0.011]  -> farkli (GA 0'i disliyor)
+  LSTM-71 - GRU-88  (4 vs 4 tohum)
+    clean        A 2.026  B 2.041  fark -0.015  GA [-0.096, +0.073]  -> esdeger (GA tamamen +-0.10 icinde)
+    frames -10%  A 2.045  B 2.077  fark -0.031  GA [-0.122, +0.057]  -> belirsiz
+    frames -30%  A 2.134  B 2.222  fark -0.088  GA [-0.216, +0.016]  -> belirsiz
+    frames -50%  A 2.358  B 2.499  fark -0.141  GA [-0.245, -0.055]  -> farkli (GA 0'i disliyor)
+    noise 5%     A 2.068  B 2.140  fark -0.072  GA [-0.156, +0.032]  -> belirsiz
+    noise 10%    A 2.288  B 2.372  fark -0.084  GA [-0.176, +0.024]  -> belirsiz
+    anonymised   A 2.025  B 2.042  fark -0.017  GA [-0.100, +0.071]  -> esdeger (GA tamamen +-0.10 icinde)
+
+--- 3) Dayaniklilik: artis (bozuk - normal); fark = artis(A) - artis(B) ---
+  CfC-64 vs LSTM-71
+    frames -10%  artis A +0.008 [-0.001,+0.015]  artis B +0.019 [+0.012,+0.028]  fark -0.011  GA [-0.025, -0.000]  <- 0 disinda
+    frames -30%  artis A +0.059 [+0.042,+0.075]  artis B +0.107 [+0.083,+0.135]  fark -0.048  GA [-0.083, -0.015]  <- 0 disinda
+    frames -50%  artis A +0.145 [+0.113,+0.178]  artis B +0.332 [+0.284,+0.383]  fark -0.187  GA [-0.246, -0.133]  <- 0 disinda
+    noise 5%     artis A +0.088 [+0.049,+0.135]  artis B +0.041 [+0.006,+0.075]  fark +0.047  GA [-0.002, +0.097]  
+    noise 10%    artis A +0.342 [+0.258,+0.439]  artis B +0.262 [+0.194,+0.325]  fark +0.081  GA [-0.001, +0.158]  
+    anonymised   artis A +0.000 [-0.000,+0.001]  artis B -0.001 [-0.004,+0.001]  fark +0.001  GA [-0.001, +0.004]  
+  CfC-64 vs GRU-88
+    frames -10%  artis A +0.008 [-0.001,+0.015]  artis B +0.036 [+0.016,+0.064]  fark -0.028  GA [-0.058, -0.006]  <- 0 disinda
+    frames -30%  artis A +0.059 [+0.042,+0.075]  artis B +0.181 [+0.118,+0.265]  fark -0.122  GA [-0.206, -0.064]  <- 0 disinda
+    frames -50%  artis A +0.145 [+0.113,+0.178]  artis B +0.458 [+0.390,+0.535]  fark -0.313  GA [-0.381, -0.257]  <- 0 disinda
+    noise 5%     artis A +0.088 [+0.049,+0.135]  artis B +0.099 [+0.065,+0.133]  fark -0.010  GA [-0.043, +0.021]  
+    noise 10%    artis A +0.342 [+0.258,+0.439]  artis B +0.331 [+0.258,+0.401]  fark +0.011  GA [-0.071, +0.088]  
+    anonymised   artis A +0.000 [-0.000,+0.001]  artis B +0.001 [-0.000,+0.004]  fark -0.001  GA [-0.004, +0.000]  
+  CfC-64 vs Memoryless-448
+    frames -10%  artis A +0.008 [-0.001,+0.015]  artis B +0.029 [+0.007,+0.056]  fark -0.021  GA [-0.051, +0.004]  
+    frames -30%  artis A +0.059 [+0.042,+0.075]  artis B +0.032 [+0.008,+0.061]  fark +0.028  GA [-0.009, +0.061]  
+    frames -50%  artis A +0.145 [+0.113,+0.178]  artis B +0.034 [+0.009,+0.065]  fark +0.111  GA [+0.069, +0.156]  <- 0 disinda
+    noise 5%     artis A +0.088 [+0.049,+0.135]  artis B +0.082 [-0.045,+0.237]  fark +0.006  GA [-0.134, +0.122]  
+    noise 10%    artis A +0.342 [+0.258,+0.439]  artis B +0.872 [+0.483,+1.300]  fark -0.530  GA [-0.923, -0.180]  <- 0 disinda
+    anonymised   artis A +0.000 [-0.000,+0.001]  artis B +0.008 [-0.043,+0.095]  fark -0.008  GA [-0.095, +0.043]  
+  LSTM-71 vs GRU-88
+    frames -10%  artis A +0.019 [+0.012,+0.028]  artis B +0.036 [+0.016,+0.064]  fark -0.017  GA [-0.040, +0.002]  
+    frames -30%  artis A +0.107 [+0.083,+0.135]  artis B +0.181 [+0.118,+0.265]  fark -0.074  GA [-0.147, -0.009]  <- 0 disinda
+    frames -50%  artis A +0.332 [+0.284,+0.383]  artis B +0.458 [+0.390,+0.535]  fark -0.127  GA [-0.199, -0.045]  <- 0 disinda
+    noise 5%     artis A +0.041 [+0.006,+0.075]  artis B +0.099 [+0.065,+0.133]  fark -0.057  GA [-0.096, -0.018]  <- 0 disinda
+    noise 10%    artis A +0.262 [+0.194,+0.325]  artis B +0.331 [+0.258,+0.401]  fark -0.070  GA [-0.108, -0.033]  <- 0 disinda
+    anonymised   artis A -0.001 [-0.004,+0.001]  artis B +0.001 [-0.000,+0.004]  fark -0.003  GA [-0.006, +0.000]  
+
+--- 4) Tohum ciftleri: CfC-64 - LSTM-71, ayni tohum ---
+  tohum 0  clean        fark -0.189  GA [-0.332, -0.037]
+  tohum 0  frames -50%  fark -0.488  GA [-0.620, -0.359]
+  tohum 0  noise 10%    fark +0.024  GA [-0.111, +0.174]
+  tohum 0  artis kare50 farki -0.299  GA [-0.370, -0.235]
+  tohum 1  clean        fark +0.139  GA [+0.038, +0.267]
+  tohum 1  frames -50%  fark -0.096  GA [-0.186, +0.004]
+  tohum 1  noise 10%    fark +0.288  GA [+0.168, +0.417]
+  tohum 1  artis kare50 farki -0.235  GA [-0.292, -0.177]
+  tohum 2  clean        fark -0.184  GA [-0.403, +0.016]
+  tohum 2  frames -50%  fark -0.164  GA [-0.341, -0.000]
+  tohum 2  noise 10%    fark -0.096  GA [-0.229, +0.036]
+  tohum 2  artis kare50 farki +0.020  GA [-0.072, +0.108]
+  tohum 3  clean        fark +0.108  GA [-0.009, +0.236]
+  tohum 3  frames -50%  fark -0.125  GA [-0.275, +0.009]
+  tohum 3  noise 10%    fark -0.020  GA [-0.176, +0.121]
+  tohum 3  artis kare50 farki -0.232  GA [-0.374, -0.088]
+
+--- 5) Boyut taramasi: CfC - LSTM (ayni butce), normal ve kare -50%, artis farki ---
+  CfC-16 /LSTM-39  (3/3 tohum) normal 2.556 vs 2.616: -0.060 GA [-1.361,+1.174] -> belirsiz | kare50 -0.126 GA [-1.330,+0.953] | artis CfC +0.169 LSTM +0.235 fark -0.066 GA [-0.241,+0.077]
+  CfC-32 /LSTM-51  (3/3 tohum) normal 2.011 vs 1.888: +0.122 GA [+0.059,+0.192] -> farkli (GA 0'i disliyor) | kare50 +0.102 GA [+0.015,+0.195] | artis CfC +0.292 LSTM +0.312 fark -0.020 GA [-0.095,+0.040]
+  CfC-64 /LSTM-71  (4/4 tohum) normal 1.995 vs 2.026: -0.032 GA [-0.103,+0.039] -> belirsiz | kare50 -0.218 GA [-0.278,-0.153] | artis CfC +0.145 LSTM +0.332 fark -0.187 GA [-0.246,-0.133]
+  CfC-128/LSTM-105 (3/3 tohum) normal 2.052 vs 1.976: +0.076 GA [-0.013,+0.174] -> belirsiz | kare50 +0.320 GA [+0.188,+0.467] | artis CfC +0.494 LSTM +0.249 fark +0.244 GA [+0.132,+0.374]
+
+--- 6) Hafizasiz-448: oturum ve duran/hareketli (duran: hiz < 1.0 km/h) ---
+  h_yok448_tohum0    duran RMSE 2.831 (61% ornek)  hareketli RMSE 3.264  | oturum: CloudyNoon 3.23  WetSunset 1.95  CloudyNoon 1.91  CloudySuns 1.51  WetCloudyN 7.26  WetCloudyN 2.26  CloudyNoon 2.49  ClearNoon 2.65  WetNoon 2.24  ClearNight 2.12  ClearNight 2.38  CloudyNigh 2.15
+  h_yok448_tohum1    duran RMSE 1.223 (61% ornek)  hareketli RMSE 3.017  | oturum: CloudyNoon 1.40  WetSunset 1.80  CloudyNoon 1.86  CloudySuns 1.50  WetCloudyN 3.04  WetCloudyN 1.74  CloudyNoon 2.16  ClearNoon 2.60  WetNoon 1.82  ClearNight 2.18  ClearNight 2.32  CloudyNigh 2.44
+  h_yok448_tohum2    duran RMSE 3.403 (61% ornek)  hareketli RMSE 3.093  | oturum: CloudyNoon 1.45  WetSunset 1.84  CloudyNoon 2.08  CloudySuns 1.48  WetCloudyN 9.20  WetCloudyN 2.39  CloudyNoon 1.83  ClearNoon 2.62  WetNoon 1.67  ClearNight 2.23  ClearNight 2.46  CloudyNigh 2.58
+  h_yok448_tohum3    duran RMSE 0.854 (61% ornek)  hareketli RMSE 2.910  | oturum: CloudyNoon 1.45  WetSunset 1.64  CloudyNoon 1.91  CloudySuns 1.44  WetCloudyN 2.14  WetCloudyN 1.77  CloudyNoon 1.89  ClearNoon 2.43  WetNoon 1.84  ClearNight 2.27  ClearNight 2.14  CloudyNigh 2.10
+  h_cfc64_tohum0     duran RMSE 0.618 (61% ornek)  hareketli RMSE 2.931  | oturum: CloudyNoon 1.38  WetSunset 1.81  CloudyNoon 1.73  CloudySuns 1.47  WetCloudyN 1.78  WetCloudyN 1.55  CloudyNoon 2.30  ClearNoon 2.21  WetNoon 2.05  ClearNight 2.21  ClearNight 2.09  CloudyNigh 1.91
+  h_lstm71_tohum0    duran RMSE 0.679 (61% ornek)  hareketli RMSE 3.224  | oturum: CloudyNoon 1.48  WetSunset 2.14  CloudyNoon 2.11  CloudySuns 1.52  WetCloudyN 1.79  WetCloudyN 2.20  CloudyNoon 1.95  ClearNoon 2.43  WetNoon 1.98  ClearNight 2.37  ClearNight 2.53  CloudyNigh 2.23
+
+--- 7) Belirsizlik (normal_mc): Spearman yeniden, secici tahmin (tum tohumlarin ortalamasi) ---
+  CfC-64         Spearman t0 0.19 t1 0.61 t2 0.34 t3 0.57 | RMSE %100 1.988 -> %90 1.518 -> %80 1.236 -> %50 0.763 | ort. belirsizlik: clean 0.202 frames -10% 0.207 frames -30% 0.236 frames -50% 0.278 noise 5% 0.219 noise 10% 0.258
+  LSTM-71        Spearman t0 0.39 t1 0.61 t2 0.59 t3 0.45 | RMSE %100 2.028 -> %90 1.205 -> %80 0.919 -> %50 0.625 | ort. belirsizlik: clean 0.156 frames -10% 0.168 frames -30% 0.209 frames -50% 0.248 noise 5% 0.168 noise 10% 0.198
+  GRU-88         Spearman t0 0.46 t1 0.42 t2 0.38 t3 0.65 | RMSE %100 2.044 -> %90 1.310 -> %80 1.055 -> %50 0.752 | ort. belirsizlik: clean 0.193 frames -10% 0.201 frames -30% 0.224 frames -50% 0.245 noise 5% 0.212 noise 10% 0.256
+  Memoryless-448 Spearman t0 0.65 t1 0.83 t2 0.78 t3 0.34 | RMSE %100 2.615 -> %90 1.453 -> %80 1.019 -> %50 0.454 | ort. belirsizlik: clean 0.261 frames -10% 0.261 frames -30% 0.260 frames -50% 0.261 noise 5% 0.317 noise 10% 0.554
+
+--- 8) Kamera gizli (H-A4): viraj RMSE orani kamera gizli / normal (esik 1.5) ---
+  CfC-16         t0 x1.93 t1 x2.06 t2 x2.15 | ort x2.05 | en dusuk x1.93 -> >=1.5 OK
+  CfC-32         t0 x1.91 t1 x1.79 t2 x1.78 | ort x1.82 | en dusuk x1.78 -> >=1.5 OK
+  CfC-64         t0 x2.14 t1 x2.24 t2 x1.61 t3 x1.90 | ort x1.97 | en dusuk x1.61 -> >=1.5 OK
+  CfC-128        t0 x2.06 t1 x2.06 t2 x1.86 | ort x1.99 | en dusuk x1.86 -> >=1.5 OK
+  GRU-88         t0 x2.03 t1 x1.90 t2 x1.80 t3 x1.96 | ort x1.92 | en dusuk x1.80 -> >=1.5 OK
+  LSTM-39        t0 x2.24 t1 x1.99 t2 x2.07 | ort x2.10 | en dusuk x1.99 -> >=1.5 OK
+  LSTM-51        t0 x1.68 t1 x2.16 t2 x2.09 | ort x1.97 | en dusuk x1.68 -> >=1.5 OK
+  LSTM-71        t0 x1.82 t1 x2.02 t2 x1.63 t3 x2.08 | ort x1.89 | en dusuk x1.63 -> >=1.5 OK
+  LSTM-105       t0 x1.90 t1 x2.10 t2 x1.85 | ort x1.95 | en dusuk x1.85 -> >=1.5 OK
+  Memoryless-448 t0 x1.65 t1 x2.01 t2 x1.92 t3 x2.05 | ort x1.91 | en dusuk x1.65 -> >=1.5 OK
